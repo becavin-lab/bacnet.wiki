@@ -22,8 +22,8 @@ The following tutorials will show you how to build such a website using BACNET p
 
 ## First-Steps
 
-[Install BACNET](First-Step/Install bacnet) - Install BACNET platform
+[Install BACNET](https://github.com/becavin-lab/bacnet/wiki/Install-bacnet) - Install BACNET platform
 
-[Eclipse RAP and RCP architecture](First-Step/Eclipse rap and rcp architecture) - Some tutorials to get familiar with Eclipse RAP and RCP architecture
+[Eclipse RAP and RCP architecture](https://github.com/becavin-lab/bacnet/wiki/Eclipse-RAP-and-RCP-architecture) - Some tutorials to get familiar with Eclipse RAP and RCP architecture
 
-[Develop your first multi omics website](First-Step/Develop your first multi omics website) - Quickly develop a multi-omics website using sample datasets
+[Develop your first multi omics website](https://github.com/drbecavin/becavin-lab/bacnet/wiki/Develop-your-first-multi-omics-website) - Quickly develop a multi-omics website using sample datasets
