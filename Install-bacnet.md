@@ -12,13 +12,12 @@ We will now create a new workspace and install the Target Platform to be able to
 * Create a new workspace named : **workspaceRAP**
 * In the welcome page, select *Overview*, and click on *Rich Ajax Platform (RAP)* tutorial.
  This will bring you through the different steps to install RAP Target Platform
-
-![Capture_d_écran__2_](/uploads/64494190d73a3b74ccea2cc5aa4a676c/Capture_d_écran__2_.png)
+![image1](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_1.png)
 
 * **Install the latest stable RAP Target Platform**
 * You need to install Eclipse e4 RAP target platform. Go in *Window > Preferences > Plug-in Development > Target Platform*. You should see your installed RAP target platform.
 
-![Capture_d_écran__3_](/uploads/799a2cf921c182c9f152705efb3982ff/Capture_d_écran__3_.png)
+![Capture_d_écran__3_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_2.png)
 
 * Click on *Edit > Add > Software site* and add Eclipse e4. 
 
@@ -26,7 +25,7 @@ For RAP 3.5, you can add **Eclipse RAP e4 Runtime 3.5 - http://download.eclipse.
 
 * Validate. You should have now a full Eclipse e4 RAP target platform which should look like that:
 
-![Capture_d_écran__4_](/uploads/947bbf1188523f38c7c1b7f73ec199a1/Capture_d_écran__4_.png)
+![Capture_d_écran__4_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_3.png)
 
 * Finally, Eclipse community provides many tools to help you develop softwares. Go to *Help > Install New Software...*
 * In the Eclipse update site (i.e. Photon - http://download.eclipse.org/releases/photon) go in the category *Web, XML, JavaEE and OSGi Entreprise Development* and select:
@@ -44,12 +43,12 @@ For RAP 3.5, you can add **Eclipse RAP e4 Runtime 3.5 - http://download.eclipse.
 * Choose the git folder in the root directory
 * Select *BACNET* plugins for RAP development = all except *eclipse.e4.rcp*
 
-![Capture_d_écran__5_](/uploads/cd132815fb240315b21f5297fd6fa731/Capture_d_écran__5_.png)
+![Capture_d_écran__5_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_4.png)
 
 * Click on *Finish*
 * You should have all BACNET plugins installed. Check that you have no **Errors** in the **Problems** windows.
 
-![Capture_d_écran__6_](/uploads/bfe85bfcb9d8a0beb0b6989a3b348a0a/Capture_d_écran__6_.png)
+![Capture_d_écran__6_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_5.png)
 
 * You are ready to proceed and start developing your own multi-omics website
 
