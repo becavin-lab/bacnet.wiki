@@ -29,9 +29,9 @@ For RAP 3.5, you can add **Eclipse RAP e4 Runtime 3.5 - http://download.eclipse.
 
 * Finally, Eclipse community provides many tools to help you develop softwares. Go to *Help > Install New Software...*
 * In the Eclipse update site (i.e. Photon - http://download.eclipse.org/releases/photon) go in the category *Web, XML, JavaEE and OSGi Entreprise Development* and select:
-              1.  *Rich Ajax Platform (RAP) Tools*
-              2.  *WAR Products (Incubation)*
-              3.  *Eclipse Web Developer Tools, including HTML, JavaScript, CSS, XHTML, and more.*
+1.  _Rich Ajax Platform (RAP) Tools_
+2.  _WAR Products (Incubation)_
+3.  _Eclipse Web Developer Tools, including HTML, JavaScript, CSS, XHTML, and more._
 * Install these plugins
 * **You are all set to develop Eclipse e4 RAP websites**
 
