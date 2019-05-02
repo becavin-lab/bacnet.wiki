@@ -38,7 +38,7 @@ For RAP 3.5, you can add **Eclipse RAP e4 Runtime 3.5 - http://download.eclipse.
 
 ### Import of BACNET ###
 
-* `Git clone` BACNET on your computer : git@gitlab.pasteur.fr:bacnet/Bacnet-public.git
+* `Git clone` BACNET on your computer : git@github.com:becavin-lab/bacnet.git
 * Import all projects in your workspace by clicking on *File > Import > Existing Projects into Workspace*
 * Choose the git folder in the root directory
 * Select *BACNET* plugins for RAP development = all except *eclipse.e4.rcp*
