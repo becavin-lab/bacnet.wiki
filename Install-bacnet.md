@@ -36,6 +36,11 @@ For RAP 3.5, you can add **Eclipse RAP e4 Runtime 3.5 - http://download.eclipse.
 * **You are all set to develop Eclipse e4 RAP websites**
 
 
+### Import BACNET dependencies
+
+Install Maven management through eGIT
+[https://download.eclipse.org/egit/updates/](https://download.eclipse.org/egit/updates/)
+
 ### Import of BACNET ###
 
 * `Git clone` BACNET on your computer : git@github.com:becavin-lab/bacnet.git
