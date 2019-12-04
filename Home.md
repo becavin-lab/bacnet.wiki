@@ -29,5 +29,11 @@ The following tutorials will show you how to build such a website using BACNET p
 ## Deploy ListeriomicsSample multi-omics website
 
 [Develop your first multi omics website](https://github.com/becavin-lab/bacnet/wiki/Develop-your-first-multi-omics-website) - Quickly develop a multi-omics website using sample datasets
+[Add Genomes](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) - Add Genomes to your website
+[Add Genomes](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) - Add Genomes to your website
+[Add Genomes](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) - Add Genomes to your website
+[Add Genomes](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) - Add Genomes to your website
+[Add Genomes](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) - Add Genomes to your website
+[Add Genomes](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) - Add Genomes to your website
 
 [Deploy your first multi omics website](https://github.com/becavin-lab/bacnet/wiki/Develop-your-first-multi-omics-website) - Quickly develop a multi-omics website using sample datasets
