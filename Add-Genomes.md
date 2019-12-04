@@ -1,1 +1,10 @@
-Describe Genomics panel
+Panel to add all genomes to BACNET database.
+
+If the list of genomes is found in your database folder you should see all your genomes listed in the table with the validated box unchecked. To validate them click on **Validate Genomics database**. This can take a few minutes because it needs to load all sequences for each genome.
+
+![Capture_d_écran__11_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Genomics.png)
+
+In the console you can see the number of chromosomes and genes found for each validated genome.
+
+Verify whether all _Validated_ boxes are checked, otherwise click on **Add unvalidated Genomes to the database**.
+Once each genome is validated create a summary by clicking the **Create Genome summary table** button.
