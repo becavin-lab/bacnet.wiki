@@ -5,3 +5,5 @@ Click on **Validate Comparisons database** and verify that each _Validated_ box 
 ![Capture_d_écran__12_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Comparisons.png)
 
 When each comparisons is validated click on **Create Transcriptomics Comparisons table**. In the console is printed the path to the created file.
+
+Now pursue on the _**Transcriptomics**_ panel.
