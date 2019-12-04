@@ -20,3 +20,5 @@ Depending on the size of your screen, zoom back if needed to be able to see all 
 ![Capture_d_écran__9_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Home_3.png)
 
 You can now select which database you want to work with at the top of the page. For this tutorial we will use ListeriomicsSample.
+
+Start adding data to your database by following the instructions for the _**Genomics**_ panel first.
