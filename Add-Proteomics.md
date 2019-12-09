@@ -8,4 +8,4 @@ Click on **Validate Proteomics database**. If some proteomes are still unvalidat
 
 When all proteomes are added click on **Create Proteome atlas**. It creates files in the _Proteomes_ folder of your database (Eclipse console is giving you detailed pathway and files).
 
-Now pursue on the _**Co_expression Network**_ panel.
+Now pursue on the _**Co Expression Network**_ panel.
