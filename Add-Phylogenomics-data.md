@@ -34,4 +34,4 @@ To verify that BlastP scripts were run correctly click on **Check BlastP script*
 
 To create the homologs table click on **Create Homolog tables** and check in Eclipse console that no errors or unfound files were mentionned. If no problem appeared click on **Add Homologs information to Genomes** to finish adding the found homologs to your database.
 
-Now pursue on the **Comparisons** panel.
+Now pursue on the _**Comparisons**_ panel.
