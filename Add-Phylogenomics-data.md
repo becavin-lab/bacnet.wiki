@@ -26,4 +26,10 @@ Click on **Create BlastP script**. As stated on the console you need to update t
 
 Check the following screenshot for the paths to change.
 
+![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Homologs_1.png)
 
+After applying those changes click again on **Create BlastP script**. Through command line launch the created BlastP scripts. All scripts are stored in _/GenomeNCBI/Temp/Threads/Commands/_.
+
+To verify that BlastP scripts were run correctly click on **Check BlastP script**.
+
+To create the homologs table click on **Create Homolog tables** and check in Eclipse console that no errors or unfound files were mentionned. If no problem appeared click on **Add Homologs information to Genomes** to finish adding the found homologs to your database.
