@@ -25,4 +25,7 @@ Depending on the size of your screen, zoom back if needed to be able to see all 
 
 You can now select which database you want to work with at the top of the page. For this tutorial we will use ListeriomicsSample. Be sure you already clone the database from here : [ListeriomicsSample](https://github.com/becavin-lab/ListeriomicsSample). Update the _BacnetDatabase.ini_ file after that to indicate the right database path.
 
+You can now deploy the website. In Eclipse, expand folder bacnet.e4.rap, right click on bacnet.e4.rap.launch, select "Run as" then "2 bacnet.e4.rap".
+
+
 Start adding data to your database by following the instructions for the [Genomics](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) panel first.
