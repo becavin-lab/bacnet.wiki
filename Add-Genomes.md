@@ -9,4 +9,9 @@ In the console you can see the number of chromosomes and genes found for each va
 Verify whether all _Validated_ boxes are checked, otherwise click on **Add unvalidated Genomes to the database**.
 Once each genome is validated create a summary by clicking the **Create Genome summary table** button.
 
+If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Eclipse. Go to _Genomics_ tool, you should obtain the list of genomes.
+
+![Genomic tool](https://github.com/becavin-lab/bacnet/blob/tutorial/wiki/phylogenomics.PNG)
+
+
 Now pursue on the [Phylogeny](https://github.com/becavin-lab/bacnet/wiki/Add-Phylogenomics-data) panel.
