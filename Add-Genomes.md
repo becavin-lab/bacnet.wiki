@@ -9,4 +9,4 @@ In the console you can see the number of chromosomes and genes found for each va
 Verify whether all _Validated_ boxes are checked, otherwise click on **Add unvalidated Genomes to the database**.
 Once each genome is validated create a summary by clicking the **Create Genome summary table** button.
 
-Now pursue on the _**Phylogeny**_ panel.
+Now pursue on the [Phylogeny](https://github.com/becavin-lab/bacnet/wiki/Add-Phylogenomics-data) panel.
