@@ -1,0 +1,1 @@
+Start adding data to your database by following the instructions for the [Genomics](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) panel first.
