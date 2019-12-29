@@ -1,6 +1,6 @@
 # Summary
 
-Bacnet is a Java based platform for fast development of ‘personalized’ multiomics website. Bacnet is easy to import, modify and deploy on web server. Bacnet was used already for the development of four websites, two of them being already published [Listeriomics](https://listeriomics.pasteur.fr/Listeriomics/#bacnet.Listeria)[Bécavin et al., 2017](https://msystems.asm.org/content/2/2/e00186-16), [CrisprGo](http://hub13.hosting.pasteur.fr:8080/CRISPRBrowser/)[Rousset et al., 2018](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1007749). We believe Bacnet is the only platform available which allows to easily create website for sharing and publishing scientific results of specific multiomics analysis, opening the era of ‘personalized omics’.
+Bacnet is a Java based platform for fast development of ‘personalized’ multiomics website. Bacnet is easy to import, modify and deploy on web server. Bacnet was used already for the development of four websites, two of them being already published [Listeriomics](https://listeriomics.pasteur.fr/Listeriomics/#bacnet.Listeria) ([Bécavin et al., 2017](https://msystems.asm.org/content/2/2/e00186-16)), [CrisprGo](http://hub13.hosting.pasteur.fr:8080/CRISPRBrowser/)[Rousset et al., 2018]((https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1007749)). We believe Bacnet is the only platform available which allows to easily create website for sharing and publishing scientific results of specific multiomics analysis, opening the era of ‘personalized omics’.
 
 Our platform integrates different type of tools, the three most important being: 
 1.  A table tools for Heatmap drawing and manipulation. 
@@ -10,13 +10,6 @@ Our platform integrates different type of tools, the three most important being:
 ![Bacnet Ad](https://github.com/becavin-lab/bacnet/blob/tutorial/wiki/BACNET%20Ad.png)
 
 BACNET allows also to develop local software and websites with the same code. To reach this goal we used two highly connected APis , <a rel="nofollow" class="external text" href="http://wiki.eclipse.org/index.php/Rich_Client_Platform">Eclipse RCP</a> and <a rel="nofollow" class="external text" href="http://eclipse.org/rap/">Eclipse RAP</a> (<a rel="nofollow" class="external text" href="http://fr.slideshare.net/caniszczyk/single-sourcing-rcp-and-rap">single sourcing</a>).
-A referent website for *Listeria* species called <a rel="nofollow" class="external text" href="https://listeriomics.pasteur.fr/Listeriomics/#bacnet.Listeria">Listeriomics</a> has been developed using BACNET platform. The main purpose of the Listeriomics website is to give scientists a quick and easy access to tools created for answering the four questions one has when starting a study on a specific genomic element:
-
-*  What are the known functions of a genomic feature in a given strain and homologies in closely related strains?
-*  What are the biological conditions in which a genomic feature is transcribed?
-*  What are the biological conditions in which a genomic feature is translated?
-*  What is the regulation network involved with a genomic feature of interest?
-
 
 The following tutorials will show you how to build such a website using BACNET platform.
 
