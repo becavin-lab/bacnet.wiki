@@ -5,7 +5,7 @@ If you don't already have a _.svg_ phylogenomic tree in the **Annotation** folde
 Install JolyTree either using _https://gitlab.pasteur.fr/GIPhy/JolyTree_ or directly use the one in _bacnet.e4.rap.setup_. 
 To use it you will need to install some dependencies on your computer: **mash** (Ondov et al. 2016) version >= 1.0.2, **gawk** version >= 4.1.0, **FastME** (Lefort et al. 2015) version >= 2.1.5.1, **REQ** version >= 1.2.
 
-### Installation of needed packages (Linus or MAC-OS)
+### Installation of needed packages (Linux or MAC-OS)
 To facilitate their installation go to _[anaconda.org](https://www.anaconda.org)_ website, search for the dependency name and use the command line given. 
 
 ### Installation of needed packages (Windows)
@@ -50,4 +50,4 @@ To verify that BlastP scripts were run correctly click on **Check BlastP script*
 
 To create the homologs table click on **Create Homolog tables** and check in Eclipse console that no errors or unfound files were mentionned. If no problem appeared click on **Add Homologs information to Genomes** to finish adding the found homologs to your database.
 
-Now pursue on the _**Comparisons**_ panel.
+Now pursue on the [Comparisons](https://github.com/becavin-lab/bacnet/wiki/Add-Comparisons) panel.
