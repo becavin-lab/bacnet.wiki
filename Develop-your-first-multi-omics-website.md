@@ -1,4 +1,4 @@
-If you have followed the first tutorial on [How-to install BACNET](First-Step/Install bacnet) you should already have en **Eclipse e4 RAP target platform** installed and all **BACNET plugins** ready to work.
+If you have followed the first tutorial on [How-to install BACNET](https://github.com/becavin-lab/bacnet/wiki/Install-bacnet) you should already have en **Eclipse e4 RAP target platform** installed and all **BACNET plugins** ready to work.
 
 ![Capture_d_écran__6_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_5.png)
 
@@ -21,4 +21,4 @@ Depending on the size of your screen, zoom back if needed to be able to see all 
 
 You can now select which database you want to work with at the top of the page. For this tutorial we will use ListeriomicsSample.
 
-Start adding data to your database by following the instructions for the _**Genomics**_ panel first.
+Start adding data to your database by following the instructions for the [Genomics](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) panel first.
