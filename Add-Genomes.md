@@ -18,4 +18,4 @@ By clicking on _Listeria monocytogenes EGD-e_ for example you should access the 
 ![Gene tool](https://github.com/becavin-lab/bacnet/blob/tutorial/wiki/genomics.PNG)
 
 
-Now pursue on the [Phylogeny](https://github.com/becavin-lab/bacnet/wiki/Add-Phylogenomics-data) panel.
+Now pursue on the [Phylogeny](https://github.com/becavin-lab/bacnet/wiki/Add-Phylogenomics-data) data creation panel in _"bacnet.e4.rap.setup"_.
