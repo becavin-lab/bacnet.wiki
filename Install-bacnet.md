@@ -62,7 +62,7 @@ You have to add [eGit plugin](https://www.eclipse.org/egit/)
 
 * You are ready to proceed and start developing your own multi-omics website
 
-[Develop your first multi-omics website](First-Step/Develop your first multi omics website)
+![Develop your first multi-omics website](First-Step/Develop your first multi omics website)
 
 You can also do some reading about eclipse RAP and RCP (desktop version) architecture
 
