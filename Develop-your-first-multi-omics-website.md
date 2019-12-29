@@ -27,7 +27,10 @@ You can now select which database you want to work with at the top of the page. 
 
 You can now deploy the website. In Eclipse, expand folder bacnet.e4.rap, right click on bacnet.e4.rap.launch, select "Run as" then "2 bacnet.e4.rap".
 
-![Listeriomics_sAmple](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/bacnet.rap.PNG)
+![Listeriomics_sample](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/bacnet.rap.PNG)
 
+Again, if Eclipse gives you an error saying they are missing dependencies, click on _"Run Configurations > Bundles"_. Add the _"Required Bundles"_ and _"Run"_.
+
+If everything went right you should already be able to access to the different tools of ListeriomicsSample website. If not you can now start creating the database using _"bacnet.e4.rap.setup"_
 
 Start adding data to your database by following the instructions for the [Genomics](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) panel first.
