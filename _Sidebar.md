@@ -1,3 +1,5 @@
+* [Home](https://github.com/becavin-lab/bacnet/wiki)
+
 * First-Steps
 
    * [Install BACNET](https://github.com/becavin-lab/bacnet/wiki/Install-bacnet)
