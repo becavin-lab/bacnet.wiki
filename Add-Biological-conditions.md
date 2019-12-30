@@ -1,4 +1,6 @@
-If the file _BioConditions.txt_ is found with the path indicated on the right of the screen, the list of all the bioconditions is presented in a table. The indicated number of bioconditions in the database and the number of bioconditions in the table can differ if some conditions are present more than once.
+Prior to any transcriptomic or proteomic integration, one has to create **bioconditions.txt** tab-delimited text file. This file referenced all biological conditions which will be integrated in the multiomic website. It can be either metadata information on transcriptomic datasets from [ArrayExpress](https://www.ebi.ac.uk/arrayexpress/) or proteomic datasets found on specific publication.
+
+If the file **BioConditions.txt** is found with the path indicated on the right of the screen, the list of all the bioconditions is presented in a table. The indicated number of bioconditions in the database and the number of bioconditions in the table can differ if some conditions are present more than once.
 
 Click on **Validate BioConditions database**.
 
