@@ -2,7 +2,7 @@ Bacnet allows to integrate microarray, tiling and RNA-Seq datasets. Once the cor
 Then, every dataset will be serialized in binary format to ease loading. Differential expression tables for all type of transcriptomic datasets will be normalized by centering and variance normalization as described in the [Listeriomics paper](https://msystems.asm.org/content/2/2/e00186-16). For each genome an expression table will be saved. These tables are the one then used by the expression atlas tool.
 
 
-# Creation of transcriptomics datasets
+## Creation of transcriptomics datasets
 
 Upon arriving at this panel you should have created the _Transcriptomes.txt_ transcriptomics table in the **BioConditions** panel.
 
@@ -12,7 +12,7 @@ The table lists all unique transcriptome present in this file. On the right side
 
 Click on **Validate Transcriptomics database**. If some transcriptomes are still unvalidated (_Validated_ box unchecked) click on **Add unvalidated Transcriptomes to the database**. This step will take few minutes as it convert all transcriptomic files to appropriate binary files.
 
-# Creation of transcriptome atlas
+## Creation of transcriptome atlas
 
 When all transcriptomes are added click on **Create Transcriptome atlas**. It creates files in the _StreamingData_ folder of your database (Eclipse console is giving you detailed pathway and files).
 
