@@ -15,10 +15,11 @@ BACNET allows also to develop local software and websites with the same code. To
 
 
 Bacnet includes four packages which should be imported from the github repository: 
-* _bacnet_ package for all the necessary tools of the platform; Bacnet.scripts for all methods allowing creation of the database
-* _bacnet.e4.rap.setup_ a web interface for multi-omics database creation
-* _bacnet.e4.rap_ for creating the mult-iomics website
-* _bacnet.e4.rcp_ the desktop version of the website
+* _**bacnet**_ package for all the necessary tools of the platform; 
+* _**bacnet.scripts**_ for all methods allowing creation of the database_
+* _**bacnet.e4.rap.setup**_ a web interface for multi-omics database creation_
+* _**bacnet.e4.rap**_ for creating the mult-iomics website_
+* _**bacnet.e4.rcp**_ the desktop version of the website_
 
 
 The following tutorials will show you how to build such a website using BACNET platform.
