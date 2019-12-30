@@ -10,4 +10,4 @@ The _validated_ box should be checked for every condition in the table. If it is
 
 When all conditions are validated click on **Create Transcriptomics table** then on **Create Proteomics table**. The created tables can be found, as stated in the console, in respectively the _Transcriptomes_ and _Proteomes_ folders of your database.
 
-Now pursue on the _**Comparisons**_ panel.
+Now pursue on the [Comparisons](https://github.com/becavin-lab/bacnet/wiki/Add-Comparisons) panel.
