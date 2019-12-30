@@ -13,6 +13,14 @@ All these tools are already implemented in _Listeriomics_ website. See the [List
 
 BACNET allows also to develop local software and websites with the same code. To reach this goal we used two highly connected APis , <a rel="nofollow" class="external text" href="http://wiki.eclipse.org/index.php/Rich_Client_Platform">Eclipse RCP</a> and <a rel="nofollow" class="external text" href="http://eclipse.org/rap/">Eclipse RAP</a> (<a rel="nofollow" class="external text" href="http://fr.slideshare.net/caniszczyk/single-sourcing-rcp-and-rap">single sourcing</a>).
 
+
+Bacnet includes four packages which should be imported from the github repository: 
+* Bacnet package for all the necessary tools of the platform; Bacnet.scripts for all methods allowing creation of the database
+* Bacnet.e4.rap.setup a web interface for multi-omics database creation
+* Bacnet.e4.rap for creating the mult-iomics website
+* Bacnet.e4.rcp the desktop version of the website
+
+
 The following tutorials will show you how to build such a website using BACNET platform.
 
 
