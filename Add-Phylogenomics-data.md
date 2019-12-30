@@ -1,4 +1,7 @@
-This panel is dedicated to the creation of a phylogenomic tree and the determination of homologs.
+The second _bacnet.e4.rap.setup_ panel helps you create a phylogenomics tree figure, using [JolyTree](https://research.pasteur.fr/fr/software/jolytree/), of the different genomes listed in **genomes.txt** file. This tree will be displayed in the final website and used to reorder genome list in the corrected phylogeny related order.
+
+An homolog search tool is also available to complete the phylogenomics study. You can run an external script using BlastP search for comparison of all annotated proteins in all genomes. Then a Bacnet internal script will summarize Blast results and select best homolog hit for each protein in each genome. Thus, in your multiomics website, you will be able to display all homologs of a gene through all listed genomes in the gene visualization panel.
+
 
 ## Creation of the phylogenomic tree 
 If you don't already have a _.svg_ phylogenomic tree in the **Annotation** folder of your database you need to create it. To do so click on **Run Phylogenomic tree creation**. Details on the next steps should be written in the console.
