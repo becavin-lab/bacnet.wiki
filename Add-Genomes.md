@@ -1,6 +1,6 @@
-Panel to add all genomes to BACNET database.
+The first section being the most important is the one for genomic datasets. One has to provide a simple **genomics.txt** tabdelimited text file containing genome names, metadata information, and most importantly, RefSeq ftp link. Using _bacnet.e4.rap.setup_ Genomic panel, you can download the genome (.fna and .gtf files) and serialize it to allow Bacnet platform to quickly load all genomes.
 
-If the list of genomes is found in your database folder you should see all your genomes listed in the table with the validated box unchecked. To validate them click on **Validate Genomics database**. This can take a few minutes because it needs to load all sequences for each genome.
+If **genomics.txt** is found in your database folder you should see all your genomes listed in the table with the validated box unchecked. To validate them click on **Validate Genomics database**. This can take a few minutes because it needs to load all sequences for each genome.
 
 ![Capture_d_écran__11_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Genomics.png)
 
