@@ -24,4 +24,4 @@
 
    * [Add Co-Expression Networks](https://github.com/becavin-lab/bacnet/wiki/Add-Co-Expression-Networks)
 
-   * [Deploy your website](https://github.com/becavin-lab/bacnet/wiki/Deploy-your-first-multi-omics-website)
+   * [Deploy your website](https://github.com/becavin-lab/bacnet/wiki/Deploy-multi-omics-website)
