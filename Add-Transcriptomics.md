@@ -11,13 +11,26 @@ Upon arriving at this panel you should have created the _Transcriptomes.txt_ tra
 
 The table lists all unique transcriptome present in this file. On the right side of the screen you can see the actual number of transcriptomes in the file as well as the different type of data present.
 
-![Capture_d_écran__13_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Transcriptomics.png)
+![Capture_d_écran__13_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Transcriptomics.png)
 
-Click on **Validate Transcriptomics database**. If some transcriptomes are still unvalidated (_Validated_ box unchecked) click on **Add unvalidated Transcriptomes to the database**. This step will take few minutes as it convert all transcriptomic files to appropriate binary files.
+Click on **Validate Transcriptomics database**. If some transcriptomes are still unvalidated (_Validated_ box unchecked) click on **Add unvalidated Transcriptomes to the database**. This step will take few minutes as it convert all transcriptomic files to appropriate binary files. It put the files in the _StreamingData_ folder.
 
 ## Creation of transcriptome atlas
 
-When all transcriptomes are added click on **Create Transcriptome atlas**. It creates files in the _StreamingData_ folder of your database (Eclipse console is giving you detailed pathway and files).
+When all transcriptomes are added click on _Create Transcriptome atlas_. This creates the expression atlas by processing all differential expression tables containing log(Fold Change) values. It normalize all log(FC) columns by reducing the variance to 1 (see [Listeriomics](https://msystems.asm.org/content/2/2/e00186-16). The following process might take few minutes. Look at Eclipse console for checking the progress.
+The expression atlas is saved in a table format in _Database/Transcriptomes/Table_LOGFC_Listeria monocytogenes EGD-e_
+
+When everything is finished, you should be able to visualize every transcriptomic datasets on the genome viewer. Run _bacnet.e4.rap_, go in _Transcriptomic_ panel, select all datasets, and click on _Visualize their transcriptomics dataset on the Genome Viewer_. you can see that we have tiling arrays, expression arrays, transcription start sites (TSS), transcription termination sites (TTS), RNA-Seq, Ribosome profiling (Ribo-Seq).
+
+![genome viewer]((https://github.com/becavin-lab/bacnet/raw/master/wiki/all_transcriptome.png)
+
+Now, if you want to use expression atlas and visualize all transcriptomics datasets on a heatmap go back to _Transcriptomics_ panel. Click on the HeatMap Viewer_ viewer.
+
+![heatmap viewer]((https://github.com/becavin-lab/bacnet/raw/master/wiki/all_heatmap.png)
+
+You can also go on the home page, click on _Genes information_. Select your gene of interest, and click on the _Expression atlas_ panel. You will see in which transcriptome dataset your gene is differently expressed.
+
+![expression atlas]((https://github.com/becavin-lab/bacnet/raw/master/wiki/expression_atlas.png)
 
 
 Now pursue on the [Proteomics](https://github.com/becavin-lab/bacnet/wiki/Add-Proteomics) panel.
