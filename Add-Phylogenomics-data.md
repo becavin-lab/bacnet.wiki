@@ -55,4 +55,4 @@ To create the homologs table click on **Create Homolog tables** and check in Ecl
 
 If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Eclipse. Go to _Genomics_ tool, you should obtain the list of genomes and the 
 
-Now pursue on the [Comparisons](https://github.com/becavin-lab/bacnet/wiki/Add-Comparisons) panel.
+Now pursue on the [Biological Conditions](https://github.com/becavin-lab/bacnet/wiki/Add-Biological-conditions) panel.
