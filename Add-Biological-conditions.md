@@ -8,7 +8,11 @@ The _validated_ box should be checked for every condition in the table. If it is
 
 ![Capture_d_écran__10_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/BioConditions.png)
 
-When all conditions are validated click on **Create Transcriptomics table** then on **Create Proteomics table**. The created tables can be found, as stated in the console, in respectively the _Transcriptomes_ and _Proteomes_ folders of your database. 
+When all conditions are validated click on **Create Transcriptomics table** then on **Create Proteomics table**. The created tables can be found, as stated in the console, in respectively the _Transcriptomes_ and _Proteomes_ folders of your database. Chck their creation by running **bacnet.e4.rap** and click in the Banner in **Transcriptomics** or **Proteomics** button.
+
+![Transcriptomics](https://github.com/becavin-lab/bacnet/blob/master/wiki/transcriptomics.PNG)
+
+![Proteomics](https://github.com/becavin-lab/bacnet/blob/master/wiki/proteomics.PNG)
 
 You will now be able to integrate all transcriptomics and proteomics datasets. Once all omics datasets are integrated in the multi-omics database it will be possible for you, just by running _**bacnet.e4.rap**_, **to either visualize every dataset on the genome viewer, or to visualize their differential expression and absolute expression in heatmap tables**. For every corresponding genes and proteins, the expression and proteome atlas will be enable. Giving you the opportunity to  directly see which genomic element is highlighted in one of the omic dataset integrated in the database.
 
