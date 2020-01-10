@@ -14,11 +14,11 @@ After downloading you can click on **Add unvalidated Genomes to the database**. 
 
 If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Eclipse. Go to _Genomics_ tool, you should obtain the list of genomes integrated.
 
-![Genomic tool](https://github.com/becavin-lab/bacnet/blob/tutorial/wiki/phylogenomics.PNG)
+![Genomic tool](https://github.com/becavin-lab/bacnet/raw/master/wiki/genome_tool.PNG)
 
 By clicking on _Listeria monocytogenes EGD-e_ for example you should access the Gene panel with all gene information.
 
-![Gene tool](https://github.com/becavin-lab/bacnet/blob/tutorial/wiki/genomics.PNG)
+![Gene tool](https://github.com/becavin-lab/bacnet/raw/master/wiki/egde.PNG)
 
 
 Now pursue on the [Phylogeny](https://github.com/becavin-lab/bacnet/wiki/Add-Phylogenomics-data) data creation panel in _"bacnet.e4.rap.setup"_.
