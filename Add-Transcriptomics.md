@@ -22,15 +22,15 @@ The expression atlas is saved in a table format in _Database/Transcriptomes/Tabl
 
 When everything is finished, you should be able to visualize every transcriptomic datasets on the genome viewer. Run _bacnet.e4.rap_, go in _Transcriptomic_ panel, select all datasets, and click on _Visualize their transcriptomics dataset on the Genome Viewer_. you can see that we have tiling arrays, expression arrays, transcription start sites (TSS), transcription termination sites (TTS), RNA-Seq, Ribosome profiling (Ribo-Seq).
 
-![genome viewer]((https://github.com/becavin-lab/bacnet/raw/master/wiki/all_transcriptome.png)
+![genome viewer](https://github.com/becavin-lab/bacnet/raw/master/wiki/all_transcriptome.png)
 
 Now, if you want to use expression atlas and visualize all transcriptomics datasets on a heatmap go back to _Transcriptomics_ panel. Click on the HeatMap Viewer_ viewer.
 
-![heatmap viewer]((https://github.com/becavin-lab/bacnet/raw/master/wiki/all_heatmap.png)
+![heatmap viewer](https://github.com/becavin-lab/bacnet/raw/master/wiki/all_heatmap.png)
 
 You can also go on the home page, click on _Genes information_. Select your gene of interest, and click on the _Expression atlas_ panel. You will see in which transcriptome dataset your gene is differently expressed.
 
-![expression atlas]((https://github.com/becavin-lab/bacnet/raw/master/wiki/expression_atlas.png)
+![expression atlas](https://github.com/becavin-lab/bacnet/raw/master/wiki/expression_atlas.png)
 
 
 Now pursue on the [Proteomics](https://github.com/becavin-lab/bacnet/wiki/Add-Proteomics) panel.
