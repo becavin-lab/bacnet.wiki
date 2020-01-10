@@ -7,7 +7,9 @@ If **genomics.txt** is found in your database folder you should see all your gen
 In the console you can see the number of chromosomes and genes found for each validated genome.
 
 Verify whether all _Validated_ boxes are checked, otherwise you will need to add the genomes to the database.
+
 First you should download the genomes from RefSeq. For that you need in **Genomes.txt** a _RefSeq.FTP_ column containing ftp links. Click on **Download genomes from RefSeq**. This will download sequence files in .fna, annotation file in .gff, and protein sequences in .faa file.
+
 After downloading you can click on **Add unvalidated Genomes to the database**. Once each genome is validated create **Genomes_summary.txt** table by clicking the **Create Genome summary table** button. You can use **Genomes_summary.txt** to check if all genomes and genes wereintegrated in the database, and you can add the summary columns to **Genomes.txt**.
 
 If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Eclipse. Go to _Genomics_ tool, you should obtain the list of genomes integrated.
