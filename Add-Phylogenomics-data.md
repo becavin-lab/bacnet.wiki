@@ -59,6 +59,11 @@ To verify that BlastP scripts were run correctly click on **Check BlastP script*
 
 To create the homologs table click on **Create Homolog tables** and check in Eclipse console that no errors or unfound files were mentionned. If no problem appeared click on **Add Homologs information to Genomes** to finish adding the found homologs to your database.
 
-If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Eclipse. Go to _Genomics_ tool, you should obtain the list of genomes and the 
+
+
+If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Eclipse. Go to _Genomics_ tool, you should obtain the list of genomes and the corresponding phylogenomic tree.
+
+![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/phylogeno_highlight.PNG)
+
 
 Now pursue on the [Biological Conditions](https://github.com/becavin-lab/bacnet/wiki/Add-Biological-conditions) panel.
