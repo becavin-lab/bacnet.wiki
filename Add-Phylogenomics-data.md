@@ -20,7 +20,7 @@ Some of the dependencies are not available on Windows. Therefore you will need t
 4. To update the packages of your distribution (not automatically done on Windows) launch the commands _sudo apt update_ and _sudo apt upgrade_.
 5. All the command needed for phylogeny will be launched through MobaXterm interface. _[Download](https://mobaxterm.mobatek.net/)_ it and open it. Make sure the _Xserver_ (top right corner) is launched. 
 6. Launch a new WSL session: click on **Sessions > New Session**, on the window that opened click on **Shell** and select your WSL distribution for _Terminal Shell_ and click OK.
-![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/MobaXterm.png)
+![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/master/wiki/MobaXterm.png)
 7. Install the different packages through this WSL session by launching the commands **"sudo apt install _packagename_"**.
 8. To access the usual Windows drives through your WSL session you need to type **"cd /mtn/"** and they should be accessible.
 
@@ -63,7 +63,7 @@ To create the homologs table click on **Create Homolog tables** and check in Ecl
 
 If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Eclipse. Go to _Genomics_ tool, you should obtain the list of genomes and the corresponding phylogenomic tree.
 
-![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/phylogeno_highlight.PNG)
+![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/master/wiki/phylogeno_highlight.PNG)
 
 
 Now pursue on the [Biological Conditions](https://github.com/becavin-lab/bacnet/wiki/Add-Biological-conditions) panel.
