@@ -13,7 +13,6 @@ Validate co-expression networks by clicking on **Validate co-expression networks
 
 When everything is computed you can check the results in _bacnet.e4.rap_. Go in the _home_ page of the website and select _Co-Expression Network_. For each gene you can display the network of co-expressed elements.
 
-![database](https://github.com/becavin-lab/bacnet/raw/master/wiki/coexpression.PNG)
-
+![database](https://github.com/becavin-lab/bacnet/raw/master/wiki/coexpr_network.PNG)
 
 Your database is now organised and contains all necessary files. You can proceed with the [deployment](https://github.com/becavin-lab/bacnet/wiki/Deploy-multi-omics-website) of your website.
