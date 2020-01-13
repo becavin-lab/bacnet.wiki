@@ -32,7 +32,13 @@ Some of the dependencies are not available on Windows. Therefore you will need t
 
 3. To create your final phylogenomic tree select **Align Tip Labels** and **Trees>Transform branches>Proportional**, resize labels in **Tip Labels>Font Size** and resize FigTree to have a vertical image. Save the figure in _D:\Programming\GitRepository\ListeriomicsSample\Database\Annotation\PhylogenyGenomes.svg_ so that BACNET interface can access it.
 
+
+
+(We have added 3 other genomes in ListeriomicsSample to be able to create the phylogenomicTree. remove them when creating your own database)
+
 Once your phylogenomic tree is created and available you can order the genomes table. For this click on **Organize genome table with phylogenomic tree**.
+
+![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/master/wiki/figtree.PNG)
 
 ## Determination of homologs
 If a _HomologsStats.txt_ file is found by BACNET and it contains the information on the homologs for your database species you can skip this part.
