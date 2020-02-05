@@ -36,7 +36,7 @@ The following tutorials will show you how to build such a website using BACNET p
 
 ## Deploy ListeriomicsSample multi-omics website
 
-The following tutorials will help you deploy light version of listeriomics, named [ListeriomicsSample](http://www.genomique.info:10080/ListeriomicsSample/)
+The following tutorials will help you deploy light version of listeriomics, named [ListeriomicsSample](http://www.genomique.info:10080/ListeriomicsSample/).
 
 [Develop your first multi omics website](https://github.com/becavin-lab/bacnet/wiki/Develop-your-first-multi-omics-website) - Quickly develop a multi-omics website using sample datasets
 
