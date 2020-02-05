@@ -43,7 +43,7 @@ The database made of flat files should be uploaded onto the server, no SQL like 
 
 Your website should run correctly and you should be able o visualize your datasets on the _genome viewer_ or _expression Atlas_.
 **Good Job! Your first multi-omics website is running.**
-It should look like this: [ListeriomicsSample](http://www.genomique.info:10080/ListeriomicsSample)
+It should look like this: [ListeriomicsSample](http://www.genomique.info:10080/ListeriomicsSample/)
 
 ## Create a Java software version
 
