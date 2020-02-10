@@ -44,4 +44,4 @@ If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Ec
 
 ![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/master/wiki/phylogeno_highlight.PNG)
 
-Now pursue on the [Phylogeny](https://github.com/becavin-lab/bacnet/wiki/Add-Homologs) panel.
+Now pursue on the same panel to perform [Homolog search](https://github.com/becavin-lab/bacnet/wiki/Add-Homologs).
