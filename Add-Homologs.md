@@ -20,9 +20,8 @@ To create the homologs table click on **Create Homolog tables** and check in Ecl
 
 
 
-If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Eclipse. Go to _Genomics_ tool, you should obtain the list of genomes and the corresponding phylogenomic tree.
+If everything went well you can now deploy _"bacnet.e4.rap"_ by running it on Eclipse. Go to _Genes Information_ page on the _Home_ page. Select a gene, select _Homologs_ panel, you should see the 2 homologs of your protein in the other genomes.
 
-![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/master/wiki/phylogeno_highlight.PNG)
-
+![Capture_d_écran__17_](https://github.com/becavin-lab/bacnet/raw/master/wiki/homolog.PNG)
 
 Now pursue on the [Biological Conditions](https://github.com/becavin-lab/bacnet/wiki/Add-Biological-conditions) panel.
