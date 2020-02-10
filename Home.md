@@ -43,6 +43,7 @@ The following tutorials will help you deploy light version of listeriomics, name
 [Add Genomes](https://github.com/becavin-lab/bacnet/wiki/Add-Genomes) - Add Genomes to your website
 
 [Add Phylogenomics data](https://github.com/becavin-lab/bacnet/wiki/Add-Phylogenomics-data) - Add Phylogenomics information to your website
+[Add Homologs](https://github.com/becavin-lab/bacnet/wiki/Add-Homologs) - Add Homologs of each protein to your website
 
 [Add Biological conditions](https://github.com/becavin-lab/bacnet/wiki/Add-Biological-conditions) - Add Biological Conditions to your website
 
