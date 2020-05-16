@@ -2,7 +2,7 @@ The first section being the most important is the one for genomic datasets. One 
 
 If **genomics.txt** is found in your database folder you should see all your genomes listed in the table with the validated box unchecked. To validate them click on **Validate Genomics database**. This can take a few minutes because it needs to load all sequences for each genome.
 
-![Capture_d_écran__11_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Genomics.png)
+![Capture_d_écran__11_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Genomics.png)
 
 In the console you can see the number of chromosomes and genes found for each validated genome.
 
