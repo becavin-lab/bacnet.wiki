@@ -6,7 +6,7 @@ The first step to develop your multi omics website with BACNET is to modify the 
 
 In Eclipse, expand packages _bacnet > src > bacnet_ and double click on **Database.java**. Change the pathway to the **BacnetDatabase.ini** file corresponding to your OS (lines 89 to 93). 
 
-![Capture_d_écran__7_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Home_1.png)
+![Capture_d_écran__7_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Home_1.png)
 
 Next you need to specify in the _BacnetDatabase.ini_ file the correct pathway to your Database. For this go through your folders in your computer and select BACNET repository, open _BacnetDatabase.ini_ file, make the necessary changes and save it.
 
@@ -14,20 +14,20 @@ Once all pathways are set to work with your computer you can launch the BACNET p
 
 In Eclipse, expand folder _bacnet.e4.rap.setup_, right click on _bacnet.e4.rap.setup.launch_, select _"Run as"_ then **"1 bacnet.e4.rap.setup"**.
 
-![Capture_d_écran__8_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Home_2.png)
+![Capture_d_écran__8_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Home_2.png)
 
 If Eclipse gives you an error saying they are missing dependencies, click on _"Run Configurations > Bundles"_. Add the _"Required Bundles"_ and _"Run"_.
 
 A navigator page should open. If an error appears on the loading of the page, refresh it (F5).
 Depending on the size of your screen, zoom back if needed to be able to see all elements (click on the phylogeny tab and check if you can see all seven buttons).
 
-![Capture_d_écran__9_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Home_3.png)
+![Capture_d_écran__9_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Home_3.png)
 
 You can now select which database you want to work with at the top of the page. For this tutorial we will use ListeriomicsSample. Be sure you already clone the database from here : [ListeriomicsSample](https://github.com/becavin-lab/ListeriomicsSample). Update the _BacnetDatabase.ini_ file after that to indicate the right database path.
 
 You can now deploy the website. In Eclipse, expand folder bacnet.e4.rap, right click on bacnet.e4.rap.launch, select "Run as" then "2 bacnet.e4.rap".
 
-![Listeriomics_sample](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/bacnet.rap.PNG)
+![Listeriomics_sample](https://github.com/becavin-lab/bacnet/raw/master/wiki/bacnet.rap.PNG)
 
 Again, if Eclipse gives you an error saying they are missing dependencies, click on _"Run Configurations > Bundles"_. Add the _"Required Bundles"_ and _"Run"_.
 
