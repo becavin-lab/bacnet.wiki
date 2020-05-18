@@ -20,10 +20,11 @@ Here are a list of BACNET script to add in runTests() to browse ListeriomicsSamp
 * [How-to get List of proteomes?](#List-of-proteomes)
 * [How-to get list of genes and ncRNA?](#Get-list-of-genes-and-ncRNA)
 * [How-to search gene and print available information?](#Search-gene-and-print-available-information)
-* [How-to get list of genes and ncRNA?](#Get-list-of-genes-and-ncRNA)
-
-***
-
+* [How-to search gene and print its sequences?](#Search-gene-and-print-its-sequence)
+* [How-to search gene and relevant omics datasets?](#Search-gene-and-relevant-omics-datasets)
+* [How-to correlate omics datasets?](#Correlate-omics-datasets)
+* [How-to load table and add annotation?](#Load-table-and-add-annotation)
+* [How-to display omics dataset on GenomeViewer?](#Display-omics-dataset-on-GenomeViewer)
 
 
 ## List of genomes
@@ -189,7 +190,8 @@ Number of chromosomes found 1
 lmo0200	203640	204353	714	- prfA, listeriolysin positive regulatory protein
 ```
 
-## search gene and print its sequence (DNA and AA)
+## Search gene and print its sequence
+(DNA and AA)
 ```
 String geneName = "lmo0200";
 String genomeName = Genome.EGDE_NAME;
@@ -212,12 +214,99 @@ ATGAACGCTCAAGCAGAAGAATTCAAAAAATATTTAGAAACTAACGGGATAAAACCAAAACAATTTCATAAAAAAGAACT
 MNAQAEEFKKYLETNGIKPKQFHKKELIFNQWDPQEYCIFLYDGITKLTSISENGTIMNLQYYKGAFVIMSGFIDTETSVGYYNLEVISEQATAYVIKINELKELLSKNLTHFFYVFQTLQKQVSYSLAKFNDFSINGKLGSICGQLLILTYVYGKETPDGIKITLDNLTMQELGYSSGIAHSSAVSRIISKLKQEKVIVYKNSCFYVQNLDYLKRYAPKLDEWFYLACPATWGKLN
 ```
 
-## search gene and print its sequence (DNA and AA)
+## Search gene and relevant omics datasets
+Get transcriptomes and proteomes in which the gene is found.
+```
+String geneName = "lmo0200";
+String genomeName = Genome.EGDE_NAME;
+Genome genome = Genome.loadGenome(genomeName);
+// search gene
+Gene gene = genome.getGeneFromName(geneName);
+
+// get transcriptomics datasets
+double cutoffLogFC = GenomeElementAtlas.DEFAULT_LOGFC_CUTOFF;
+Filter filter = new Filter();
+filter.setCutOff1(cutoffLogFC);
+GenomeElementAtlas atlas = new GenomeElementAtlas(gene, filter);
+System.out.println("Over expressed in " + atlas.getOverBioConds().size() + " transcriptomic datasets");
+for(String bioCond : atlas.getOverBioConds()) {
+    System.out.println(bioCond);
+}
+System.out.println("Under expressed in " + atlas.getUnderBioConds().size() + " transcriptomic datasets");
+// Print datasets over expressed
+for(String bioCond : atlas.getUnderBioConds()) {
+    System.out.println(bioCond);     
+}
+System.out.println("Not diff expressed in " + atlas.getNotDiffExpresseds().size() + " transcriptomic datasets");
+for(String bioCond : atlas.getNotDiffExpresseds()) {
+    System.out.println(bioCond); 
+}
+
+// get proteomics datasets 
+ExpressionMatrix exprProteomesMatrix = Database.getInstance().getExprProteomesTable(genomeName);
+System.out.println(gene.getName());
+if (exprProteomesMatrix.getRowNames().containsKey(gene.getName())) {
+    for (String header : exprProteomesMatrix.getHeaders()) {
+        double value = exprProteomesMatrix.getValue(gene.getName(), header);
+        if (value > 0) {
+            System.out.println("Found in " + header + " proteome");
+        }
+    }
+}
+```
+
+Expected output with ListeriomicsSample
+```
+Load Listeria monocytogenes EGD-e
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Genomes/Listeria monocytogenes EGD-e/GCF_000196035.1_ASM19603v1.fna
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Genomes/Listeria monocytogenes EGD-e/GCF_000196035.1_ASM19603v1_genomic.fna
+Number of chromosomes found 1
+Listeria monocytogenes EGD-e
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Transcriptomes/Table_LOGFC_Listeria monocytogenes EGD-e
+Over expressed in 2 transcriptomic datasets
+EGD_WT vs EGDe_280212
+prfA_Star vs EGDe_280212
+Under expressed in 3 transcriptomic datasets
+Extracellular_UGiessen_2010 vs IFN_Intracellular_UGiessen_2010
+Extracellular_UGiessen_2010 vs Intracellular_UGiessen_2010
+Macrophages_2014_EGDe vs BHI_2014_EGDe
+Not diff expressed in 0 transcriptomic datasets
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Proteomes/Table_Expr_Listeria monocytogenes EGD-e
+lmo0200
+Found in Stat_2009_EGDe proteome
+```
+
+## Correlate omics datasets
+Get transcriptome and proteome and correlate them
+```
 
 ```
 
 Expected output with ListeriomicsSample
 ```
+```
 
+## Load table and add annotation
+```
+ExpressionMatrix matrix = ExpressionMatrix.loadTab("/Users/user/exprMatrix.txt", true);
+matrix = Annotation.addAnnotation(matrix, Genome.loadEgdeGenome());
+matrix.saveTab("/Users/user/exprMatrix_Annot.txt","Locustag");
+```
 
-***
+## Display omics dataset on GenomeViewer
+This last piece of script has to be put in another function. It has be added to TestPart.runPostTests(EPartService partService).
+This is explain bvy the fact that GenomeViewer should be ran after the InitPage is created. All displays should be ran at the end of bacnet.e4.rap startup.
+
+```
+ArrayList<String> bioConditions = new ArrayList<>();
+bioConditions.add("EGDe_280212");
+bioConditions.add("BHI_2014_EGDe");
+bioConditions.add("EGDe_37C_TSS");
+bioConditions.add("EGDe_37C_RiboSeq");
+bioConditions.add("EGDe_37C_TermSeq");
+GenomeTranscriptomeView.displayGenomeElementAndBioConditions(partService, Genome.EGDE_NAME, bioConditions, "");
+```
+
+Expected output with ListeriomicsSample
+![multi_omics_viewer](https://github.com/becavin-lab/bacnet/raw/master/wiki/multi_omics_viewer.png)
+
