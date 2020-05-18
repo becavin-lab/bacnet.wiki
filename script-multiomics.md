@@ -15,7 +15,16 @@ Here are a list of BACNET script to add in runTests() to browse ListeriomicsSamp
 (If you need help for BACNET API go on the [JavaDoc](https://becavin-lab.github.io/bacnet/))
 
 
-## list of genomes
+[How-to get List of genomes?](##List-of-genomes)
+[How-to get List of transcriptomes?](##List-of-transcriptomes)
+[How-to get List of proteomes?](##List-of-proteomes)
+[How-to get List of genomes?](##List-of-genomes)
+
+***
+
+
+
+## List of genomes
 ```
 ArrayList<String> genomes = Genome.getAvailableGenomes();
 for(String genome : genomes) {
@@ -31,7 +40,7 @@ Listeria monocytogenes 10403S
 ```
 
 
-## list of biological conditions
+## List of biological conditions
 ```
 ArrayList<BioCondition> bioconditions = BioCondition.getAllBioConditions();
 for(BioCondition biocond : bioconditions) {
@@ -59,7 +68,7 @@ Stat_2009_EGDe Listeria monocytogenes EGD-e [Proteome]
 prfA_Star Listeria monocytogenes EGD-e [GeneExpr, Tiling]
 ```
 
-## list of transcriptomes
+## List of transcriptomes
 ```
 ArrayList<BioCondition> bioconditions = BioCondition.getAllBioConditions();
 for(BioCondition biocond : bioconditions) {
@@ -94,7 +103,7 @@ Listeria monocytogenes EGD-e prfA_Star.+.gr
 Listeria monocytogenes EGD-e prfA_Star.-.gr
 ```
 
-## list of proteomes
+## List of proteomes
 ```
 ArrayList<BioCondition> bioconditions = BioCondition.getAllBioConditions();
 for(BioCondition biocond : bioconditions) {
@@ -112,7 +121,7 @@ Listeria monocytogenes EGD-e Extracellular_BHI_2011_EGDe
 Listeria monocytogenes EGD-e Stat_2009_EGDe
 ```
 
-## get list of genes and ncRNA in a genome (ex: Listeria monocytogenes EGD-e)
+## Get list of genes and ncRNA in a genome (ex: Listeria monocytogenes EGD-e)
 ```
 // get genome
 String genomeName = Genome.EGDE_NAME;
@@ -157,7 +166,7 @@ lmor03	242276	242385	110	+ ()
 ........
 ```
 
-## search gene and print available information
+## Search gene and print available information
 ```
 String geneName = "lmo0200";
 String genomeName = Genome.EGDE_NAME;
@@ -207,3 +216,5 @@ MNAQAEEFKKYLETNGIKPKQFHKKELIFNQWDPQEYCIFLYDGITKLTSISENGTIMNLQYYKGAFVIMSGFIDTETSV
 Expected output with ListeriomicsSample
 ```
 
+
+***
