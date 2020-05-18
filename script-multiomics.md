@@ -276,14 +276,182 @@ lmo0200
 Found in Stat_2009_EGDe proteome
 ```
 
-## Correlate omics datasets
-Get transcriptome and proteome and correlate them
+## Show expression of gene in different omics dataset
 ```
+String geneName = "lmo0196";
+String genomeName = Genome.EGDE_NAME;
+Genome genome = Genome.loadGenome(genomeName);
+// search gene
+Gene gene = genome.getGeneFromName(geneName);
 
+/*
+ * Select some datasets
+ */
+ArrayList<String> bioConditions = new ArrayList<>();
+bioConditions.add("BHI_2014_EGDe"); // RNASeq data
+bioConditions.add("EGDe_280212"); // Tiling array data
+bioConditions.add("Extracellular_BHI_2011_EGDe"); // proteomics data
+
+/*
+ * Load all datasets (Load absolute expression values)
+ * Modified from: bacnet.genomeBrowser.core.DataTrack.loadData()
+ */
+ArrayList<OmicsData> omics = new ArrayList<OmicsData>();
+for (String bioCondName : bioConditions) {
+    BioCondition bioCond = BioCondition.getBioCondition(bioCondName);
+    for (Tiling tiling : bioCond.getTilings()) {
+        if (!tiling.isInfoRead()) {
+            tiling.read();
+            omics.add(tiling);
+        }
+    }
+    for (OmicsData tscData : bioCond.getOmicsData()) {
+        if (tscData.getType() == TypeData.RNASeq) {
+            ExpressionData rnaseq = (ExpressionData) tscData;
+            rnaseq.load();
+            omics.add(rnaseq);
+        }
+    }
+    for (ProteomicsData proteome : bioCond.getProteomes()) {
+        if (!proteome.isLoaded()) {
+            proteome.load();
+            omics.add(proteome);
+        }
+    }
+}
+
+// Get expression of the gene in each omics dataset
+for(OmicsData omic : omics) {
+    if(omic instanceof ExpressionData) {
+        if(omic.getType() == TypeData.RNASeq) {
+            ExpressionData ngs = (ExpressionData) omic;
+            double[] values = ngs.read(gene.getBegin(), gene.getEnd());
+            double value = VectorUtils.mean(values);
+            System.out.println("RNA expression of " +gene.getName() + " = "+ ngs.getName()+ " " + value);
+        }else if(omic.getType() == TypeData.Tiling) {
+            Tiling tiling = (Tiling) omic;
+            double[] values = tiling.get(gene.getBegin(), gene.getEnd(), true);
+            double value = VectorUtils.mean(values);
+            System.out.println("Tiling expression of " +gene.getName() + " = "+ tiling.getName()+ " " + value);
+        }
+    }else if(omic instanceof ProteomicsData) {
+        ProteomicsData proteome = (ProteomicsData) omic;
+        double value = proteome.getValue(gene.getName(), ""+ColNames.VALUE);
+        System.out.println("Proteome expression of " +gene.getName() + " = " + proteome.getName()+ " " + value);
+    }
+}
 ```
 
 Expected output with ListeriomicsSample
 ```
+RNA expression of lmo0196 = BHI_2014_EGDe_f 8.947220907622064
+RNA expression of lmo0196 = BHI_2014_EGDe_r 0.0
+Tiling expression of lmo0196 = EGDe_280212.+.gr 7.040657774895381
+Tiling expression of lmo0196 = EGDe_280212.-.gr 1.9403730330008202
+Proteome expression of lmo0196 = Extracellular_BHI_2011_EGDe 2.0
+```
+
+## Correlate gene expression in omics datasets
+Get transcriptome and proteome and correlate 
+```
+String genomeName = Genome.EGDE_NAME;
+Genome genome = Genome.loadGenome(genomeName);
+
+//Select some datasets
+ArrayList<String> bioConditions = new ArrayList<>();
+bioConditions.add("BHI_2014_EGDe"); // RNASeq data
+bioConditions.add("EGDe_280212"); // Tiling array data
+bioConditions.add("Extracellular_BHI_2011_EGDe"); // proteomics data
+
+/*
+ * Load all datasets (Load absolute expression values)
+ * Modified from: bacnet.genomeBrowser.core.DataTrack.loadData()
+ */
+ArrayList<OmicsData> omics = new ArrayList<OmicsData>();
+for (String bioCondName : bioConditions) {
+    BioCondition bioCond = BioCondition.getBioCondition(bioCondName);
+    for (Tiling tiling : bioCond.getTilings()) {
+        if (!tiling.isInfoRead()) {
+            tiling.read();
+            omics.add(tiling);
+        }
+    }
+    for (OmicsData tscData : bioCond.getOmicsData()) {
+        if (tscData.getType() == TypeData.RNASeq) {
+            ExpressionData rnaseq = (ExpressionData) tscData;
+            rnaseq.load();
+            omics.add(rnaseq);
+        }
+    }
+    for (ProteomicsData proteome : bioCond.getProteomes()) {
+        if (!proteome.isLoaded()) {
+            proteome.load();
+            omics.add(proteome);
+        }
+    }
+}
+
+
+// Get expression of the genes in each omics dataset
+HashMap<String, double[]> dataTOvalue = new HashMap<String, double[]>();
+for(OmicsData omic : omics) {
+    System.out.println("Get expression value from "+omic.getName());
+    double[] valueOmic = new double[genome.getGeneNames().size()];
+    int k = 0;
+    for(String geneName : genome.getGeneNames()) {
+        Gene gene = genome.getGeneFromName(geneName);
+        if(omic instanceof ExpressionData) {
+            if(omic.getType() == TypeData.RNASeq) {
+                ExpressionData ngs = (ExpressionData) omic;
+                double[] values = ngs.read(gene.getBegin(), gene.getEnd());
+                double value = VectorUtils.mean(values);
+                valueOmic[k] = value;
+            }else if(omic.getType() == TypeData.Tiling) {
+                Tiling tiling = (Tiling) omic;
+                double[] values = tiling.get(gene.getBegin(), gene.getEnd(), true);
+                double value = VectorUtils.mean(values);
+                valueOmic[k] = value;
+            }
+        }else if(omic instanceof ProteomicsData) {
+            ProteomicsData proteome = (ProteomicsData) omic;
+            double value = proteome.getValue(gene.getName(), ""+ColNames.VALUE);
+            valueOmic[k] = value;
+        }
+        k++;
+    }
+    dataTOvalue.put(omic.getName(), valueOmic);
+}
+
+// calculate correlation
+System.out.println(dataTOvalue.size());
+for(int i=0;i<dataTOvalue.size();i++) {
+    String data1 = (String) dataTOvalue.keySet().toArray()[i];
+    for(int j=i+1;j<dataTOvalue.size();j++) {
+        String data2 = (String) dataTOvalue.keySet().toArray()[j];
+        double pearson = VectorUtils.pearsonCorrelation(dataTOvalue.get(data1), dataTOvalue.get(data2));
+        System.out.println("Pearson correlation " + data1 + " vs " + data2 + " = "+pearson);
+    }
+}
+```
+
+Expected output with ListeriomicsSample
+```
+Get expression value from BHI_2014_EGDe_f
+Get expression value from BHI_2014_EGDe_r
+Get expression value from EGDe_280212.+.gr
+Get expression value from EGDe_280212.-.gr
+Get expression value from Extracellular_BHI_2011_EGDe
+5
+Pearson correlation BHI_2014_EGDe_r vs BHI_2014_EGDe_f = -0.41445242767486445
+Pearson correlation BHI_2014_EGDe_r vs Extracellular_BHI_2011_EGDe = 0.18967716183382038
+Pearson correlation BHI_2014_EGDe_r vs EGDe_280212.+.gr = -0.1271332697577054
+Pearson correlation BHI_2014_EGDe_r vs EGDe_280212.-.gr = 0.8343485426119056
+Pearson correlation BHI_2014_EGDe_f vs Extracellular_BHI_2011_EGDe = 0.09040552038115299
+Pearson correlation BHI_2014_EGDe_f vs EGDe_280212.+.gr = 0.7916789004459144
+Pearson correlation BHI_2014_EGDe_f vs EGDe_280212.-.gr = -0.24692357602934614
+Pearson correlation Extracellular_BHI_2011_EGDe vs EGDe_280212.+.gr = 0.13169483731106035
+Pearson correlation Extracellular_BHI_2011_EGDe vs EGDe_280212.-.gr = 0.15163077495892452
+Pearson correlation EGDe_280212.+.gr vs EGDe_280212.-.gr = 0.04453016177144432
 ```
 
 ## Load table and add annotation
