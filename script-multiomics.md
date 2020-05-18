@@ -29,7 +29,7 @@ Here are a list of BACNET script to add in runTests() to browse ListeriomicsSamp
 
 
 ## List of genomes
-```
+```Java
 ArrayList<String> genomes = Genome.getAvailableGenomes();
 for(String genome : genomes) {
      System.out.println(genome);
@@ -45,7 +45,7 @@ Listeria monocytogenes 10403S
 
 
 ## List of biological conditions
-```
+```Java
 ArrayList<BioCondition> bioconditions = BioCondition.getAllBioConditions();
 for(BioCondition biocond : bioconditions) {
     System.out.println(biocond.getName() +" "+ biocond.getGenomeName() +" "+ biocond.getTypeDataContained());
@@ -73,7 +73,7 @@ prfA_Star Listeria monocytogenes EGD-e [GeneExpr, Tiling]
 ```
 
 ## List of transcriptomes
-```
+```Java
 ArrayList<BioCondition> bioconditions = BioCondition.getAllBioConditions();
 for(BioCondition biocond : bioconditions) {
     for(OmicsData omics : biocond.getTranscriptomesData()){
@@ -108,7 +108,7 @@ Listeria monocytogenes EGD-e prfA_Star.-.gr
 ```
 
 ## List of proteomes
-```
+```Java
 ArrayList<BioCondition> bioconditions = BioCondition.getAllBioConditions();
 for(BioCondition biocond : bioconditions) {
     for(OmicsData omics : biocond.getProteomicsData()){
@@ -127,7 +127,7 @@ Listeria monocytogenes EGD-e Stat_2009_EGDe
 
 ## Get list of genes and ncRNA
 Search them in a genome (ex: Listeria monocytogenes EGD-e)
-```
+```Java
 // get genome
 String genomeName = Genome.EGDE_NAME;
 System.out.println("Open: "+genomeName);
@@ -172,7 +172,7 @@ lmor03	242276	242385	110	+ ()
 ```
 
 ## Search gene and print available information
-```
+```Java
 String geneName = "lmo0200";
 String genomeName = Genome.EGDE_NAME;
 Genome genome = Genome.loadGenome(genomeName);
@@ -193,7 +193,7 @@ lmo0200	203640	204353	714	- prfA, listeriolysin positive regulatory protein
 
 ## Search gene and print its sequence
 (DNA and AA)
-```
+```Java
 String geneName = "lmo0200";
 String genomeName = Genome.EGDE_NAME;
 Genome genome = Genome.loadGenome(genomeName);
@@ -217,7 +217,7 @@ MNAQAEEFKKYLETNGIKPKQFHKKELIFNQWDPQEYCIFLYDGITKLTSISENGTIMNLQYYKGAFVIMSGFIDTETSV
 
 ## Search gene and relevant omics datasets
 Get transcriptomes and proteomes in which the gene is found.
-```
+```Java
 String geneName = "lmo0200";
 String genomeName = Genome.EGDE_NAME;
 Genome genome = Genome.loadGenome(genomeName);
@@ -278,7 +278,7 @@ Found in Stat_2009_EGDe proteome
 ```
 
 ## Show expression of gene in different omics dataset
-```
+```Java
 String geneName = "lmo0196";
 String genomeName = Genome.EGDE_NAME;
 Genome genome = Genome.loadGenome(genomeName);
@@ -354,7 +354,7 @@ Proteome expression of lmo0196 = Extracellular_BHI_2011_EGDe 2.0
 
 ## Correlate omics datasets
 Get transcriptome and proteome and correlate their expression value
-```
+```Java
 String genomeName = Genome.EGDE_NAME;
 Genome genome = Genome.loadGenome(genomeName);
 
@@ -456,7 +456,7 @@ Pearson correlation EGDe_280212.+.gr vs EGDe_280212.-.gr = 0.04453016177144432
 ```
 
 ## Load table and add annotation
-```
+```Java
 ExpressionMatrix matrix = ExpressionMatrix.loadTab("/Users/user/exprMatrix.txt", true);
 matrix = Annotation.addAnnotation(matrix, Genome.loadEgdeGenome());
 matrix.saveTab("/Users/user/exprMatrix_Annot.txt","Locustag");
@@ -464,9 +464,9 @@ matrix.saveTab("/Users/user/exprMatrix_Annot.txt","Locustag");
 
 ## Display omics dataset on GenomeViewer
 This last piece of script has to be put in another function. It has be added to TestPart.runPostTests(EPartService partService).
-This is explain bvy the fact that GenomeViewer should be ran after the InitPage is created. All displays should be ran at the end of bacnet.e4.rap startup.
+This is explained by the fact that GenomeViewer should be ran after the InitPage is created. All displays should be ran at the end of bacnet.e4.rap startup.
 
-```
+```Java
 ArrayList<String> bioConditions = new ArrayList<>();
 bioConditions.add("EGDe_280212");
 bioConditions.add("BHI_2014_EGDe");
