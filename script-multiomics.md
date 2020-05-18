@@ -15,10 +15,10 @@ Here are a list of BACNET script to add in runTests() to browse ListeriomicsSamp
 (If you need help for BACNET API go on the [JavaDoc](https://becavin-lab.github.io/bacnet/))
 
 
-[How-to get List of genomes?](##List-of-genomes)
-[How-to get List of transcriptomes?](##List-of-transcriptomes)
-[How-to get List of proteomes?](##List-of-proteomes)
-[How-to get List of genomes?](##List-of-genomes)
+* [How-to get List of genomes?](#List-of-genomes)
+* [How-to get List of transcriptomes?](#List-of-transcriptomes)
+* [How-to get List of proteomes?](#List-of-proteomes)
+* [How-to get List of genomes?](#List-of-genomes)
 
 ***
 
