@@ -58,7 +58,7 @@ The following tutorials will help you deploy light version of listeriomics, name
 
 [Deploy your website](https://github.com/becavin-lab/bacnet/wiki/Deploy-multi-omics-website) - Deploy on server your website
 
-[Run query-based multi-omics analysis](https://github.com/becavin-lab/bacnet/wiki/script-multiomics) - Create a script to query multi-omics datasets
+[Run query-based multi-omics analysis](https://github.com/becavin-lab/bacnet/wiki/Query-based-tools-in-BACNET) - Create a script to query multi-omics datasets
 
 
 ## Support
