@@ -1,14 +1,26 @@
 In this tutorial, we will explazin how-to use BACNET architecture to make query-base multi-omics analysis.
 
-First, you need to activate the script class in bacnet.e4.rap.
-![script_multiomics](https://github.com/becavin-lab/bacnet/raw/master/wiki/script_multiomics.png)
+We have added a test function which is ran when the BannerView is ran. 
+Open ''bacnet.e4.rap.TestPart.java'' -> go to runTests() function, and add 
+```
+System.out.println("test run");
+```
+
+![script_multiomics](https://github.com/becavin-lab/bacnet/raw/master/wiki/script_bacnet.png)
+
+When running "bacnet.e4.rap", you will see ''test run'' displayed in the console.
+
+We will add in runTests() different scripts to browse ListeriomicsSample database.
+
+### list of genomes
 
 
+### list of transcriptomes
 
-If you have followed the first tutorial on [How-to install BACNET](https://github.com/becavin-lab/bacnet/wiki/Install-bacnet) you should already have en **Eclipse e4 RAP target platform** installed and all **BACNET plugins** ready to work
 
-For this first step we have created a video: [Video tutorial - build multi-omics](https://youtu.be/KqZZyqxQHmg)
+### list of proteomes
 
-![Capture_d_écran__6_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_5.png)
 
-The first step to develop your multi omics website with BACNET is to modify the pathway to your database indicator file (that can be found in your cloned GIT repositery in bacnet folder). 
+### search gene and print available information
+
+
