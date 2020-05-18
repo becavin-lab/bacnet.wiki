@@ -28,4 +28,4 @@
 
    * [Deploy your website](https://github.com/becavin-lab/bacnet/wiki/Deploy-multi-omics-website)
 
-   * [Run query-based multi-omics analysis](https://github.com/becavin-lab/bacnet/wiki/script-multiomics)
+   * [Run query-based multi-omics analysis](https://github.com/becavin-lab/bacnet/wiki/Query-based-tools-in-BACNET)
