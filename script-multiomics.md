@@ -18,7 +18,9 @@ Here are a list of BACNET script to add in runTests() to browse ListeriomicsSamp
 * [How-to get List of genomes?](#List-of-genomes)
 * [How-to get List of transcriptomes?](#List-of-transcriptomes)
 * [How-to get List of proteomes?](#List-of-proteomes)
-* [How-to get List of genomes?](#List-of-genomes)
+* [How-to get list of genes and ncRNA?](#Get-list-of-genes-and-ncRNA)
+* [How-to search gene and print available information?](#Search-gene-and-print-available-information)
+* [How-to get list of genes and ncRNA?](#Get-list-of-genes-and-ncRNA)
 
 ***
 
@@ -121,7 +123,8 @@ Listeria monocytogenes EGD-e Extracellular_BHI_2011_EGDe
 Listeria monocytogenes EGD-e Stat_2009_EGDe
 ```
 
-## Get list of genes and ncRNA in a genome (ex: Listeria monocytogenes EGD-e)
+## Get list of genes and ncRNA
+Search them in a genome (ex: Listeria monocytogenes EGD-e)
 ```
 // get genome
 String genomeName = Genome.EGDE_NAME;
