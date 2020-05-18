@@ -22,6 +22,7 @@ Here are a list of BACNET script to add in runTests() to browse ListeriomicsSamp
 * [How-to search gene and print available information?](#Search-gene-and-print-available-information)
 * [How-to search gene and print its sequences?](#Search-gene-and-print-its-sequence)
 * [How-to search gene and relevant omics datasets?](#Search-gene-and-relevant-omics-datasets)
+* [How-to show expression of gene in different omics dataset?](#Show-expression-of-gene-in-different-omics-dataset)
 * [How-to correlate omics datasets?](#Correlate-omics-datasets)
 * [How-to load table and add annotation?](#Load-table-and-add-annotation)
 * [How-to display omics dataset on GenomeViewer?](#Display-omics-dataset-on-GenomeViewer)
@@ -351,8 +352,8 @@ Tiling expression of lmo0196 = EGDe_280212.-.gr 1.9403730330008202
 Proteome expression of lmo0196 = Extracellular_BHI_2011_EGDe 2.0
 ```
 
-## Correlate gene expression in omics datasets
-Get transcriptome and proteome and correlate 
+## Correlate omics datasets
+Get transcriptome and proteome and correlate their expression value
 ```
 String genomeName = Genome.EGDE_NAME;
 Genome genome = Genome.loadGenome(genomeName);
