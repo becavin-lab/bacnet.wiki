@@ -1,4 +1,4 @@
-In this tutorial, we will explazin how-to use BACNET architecture to make query-base multi-omics analysis.
+In this tutorial, we will explain how-to use BACNET architecture to make query-base multi-omics analysis.
 
 We have added a test function which is ran when the BannerView is ran. 
 Open ''bacnet.e4.rap.TestPart.java'' -> go to runTests() function, and add 
