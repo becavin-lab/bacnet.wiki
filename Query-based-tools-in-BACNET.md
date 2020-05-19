@@ -23,6 +23,7 @@ Here are a list of BACNET script to add in runTests() to browse ListeriomicsSamp
 * [How-to get list of genes and ncRNA?](#Get-list-of-genes-and-ncRNA)
 * [How-to search gene and print available information?](#Search-gene-and-print-available-information)
 * [How-to search gene and print its sequences?](#Search-gene-and-print-its-sequence)
+* [How-to search gene and print its homologs?](#Search-gene-and-print-its-homologs)
 * [How-to search gene and relevant omics datasets?](#Search-gene-and-relevant-omics-datasets)
 * [How-to show expression of gene in different omics dataset?](#Show-expression-of-gene-in-different-omics-dataset)
 * [How-to correlate omics datasets?](#Correlate-omics-datasets)
@@ -214,6 +215,51 @@ Load Listeria monocytogenes EGD-e
 /Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Genomes/Listeria monocytogenes EGD-e/GCF_000196035.1_ASM19603v1_genomic.fna
 Number of chromosomes found 1
 ATGAACGCTCAAGCAGAAGAATTCAAAAAATATTTAGAAACTAACGGGATAAAACCAAAACAATTTCATAAAAAAGAACTTATTTTTAACCAATGGGATCCACAAGAATATTGTATTTTTCTATATGATGGTATCACAAAGCTCACGAGTATTAGCGAGAACGGGACCATCATGAATTTACAATACTACAAAGGGGCTTTCGTTATAATGTCTGGCTTTATTGATACAGAAACATCGGTTGGCTATTATAATTTAGAAGTCATTAGCGAGCAGGCTACCGCATACGTTATCAAAATAAACGAACTAAAAGAACTACTGAGCAAAAATCTTACGCACTTTTTCTATGTTTTCCAAACCCTACAAAAACAAGTTTCATACAGTCTAGCTAAATTTAATGATTTTTCGATTAACGGGAAGCTTGGCTCTATTTGCGGTCAACTTTTAATCCTGACCTATGTGTATGGTAAAGAAACTCCTGATGGCATCAAGATTACACTGGATAATTTAACAATGCAGGAGTTAGGATATTCAAGTGGCATCGCACATAGCTCAGCTGTTAGCAGAATTATTTCCAAATTAAAGCAAGAGAAAGTTATCGTGTATAAAAATTCATGCTTTTATGTACAAAATCTTGATTATCTCAAAAGATATGCCCCTAAATTAGATGAATGGTTTTATTTAGCATGTCCTGCTACTTGGGGAAAATTAAATTAA
+MNAQAEEFKKYLETNGIKPKQFHKKELIFNQWDPQEYCIFLYDGITKLTSISENGTIMNLQYYKGAFVIMSGFIDTETSVGYYNLEVISEQATAYVIKINELKELLSKNLTHFFYVFQTLQKQVSYSLAKFNDFSINGKLGSICGQLLILTYVYGKETPDGIKITLDNLTMQELGYSSGIAHSSAVSRIISKLKQEKVIVYKNSCFYVQNLDYLKRYAPKLDEWFYLACPATWGKLN
+```
+
+## Search gene and print its homologs
+Print result as fasta file
+```Java
+String geneName = "lmo0200";
+String genomeName = Genome.EGDE_NAME;
+Genome genome = Genome.loadGenome(genomeName);
+// search gene
+Gene gene = genome.getGeneFromName(geneName);
+ArrayList<String> listResults = new ArrayList<String>();
+for(String genomeNameHomolog : gene.getConservationHashMap().keySet()) {
+    Genome genomeHomolog = Genome.loadGenome(genomeNameHomolog);
+    String homologInfo = gene.getConservationHashMap().get(genomeNameHomolog);
+    String genehomologName = homologInfo.split(";")[0];
+    String similarity = homologInfo.split(";")[2];
+    Gene genehomolog = genomeHomolog.getGeneFromName(genehomologName);
+    listResults.add("> "+ genehomologName + " - "+genomeNameHomolog + " - similarity="+similarity);
+    listResults.add(genehomolog.getSequenceAA());
+}
+for(String result : listResults) {
+    System.out.println(result);
+}
+```
+
+Expected output with ListeriomicsSample
+```
+Load Listeria monocytogenes EGD-e
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Genomes/Listeria monocytogenes EGD-e/GCF_000196035.1_ASM19603v1.fna
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Genomes/Listeria monocytogenes EGD-e/GCF_000196035.1_ASM19603v1_genomic.fna
+Number of chromosomes found 1
+Load Listeria monocytogenes EGD
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Genomes/Listeria monocytogenes EGD/GCF_000582845.1_SV_1.fna
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Genomes/Listeria monocytogenes EGD/GCF_000582845.1_SV_1_genomic.fna
+Number of chromosomes found 1
+Load Listeria monocytogenes 10403S
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Genomes/Listeria monocytogenes 10403S/GCF_000168695.2_ASM16869v2_genomic.fna
+/Users/christophebecavin/Documents/BACNET/ListeriomicsSample/Database/Genomes/Listeria monocytogenes 10403S/GCF_000168695.2_ASM16869v2.fna
+Number of chromosomes found 1
+> lmo0200 - Listeria monocytogenes EGD-e - similarity=1.0
+MNAQAEEFKKYLETNGIKPKQFHKKELIFNQWDPQEYCIFLYDGITKLTSISENGTIMNLQYYKGAFVIMSGFIDTETSVGYYNLEVISEQATAYVIKINELKELLSKNLTHFFYVFQTLQKQVSYSLAKFNDFSINGKLGSICGQLLILTYVYGKETPDGIKITLDNLTMQELGYSSGIAHSSAVSRIISKLKQEKVIVYKNSCFYVQNLDYLKRYAPKLDEWFYLACPATWGKLN
+> LMON_RS00965 - Listeria monocytogenes EGD - similarity=0.9915612
+MNAQAEEFKKYLETNGIKPKQFHKKELIFNQWDPQEYCIFLYDGITKLTSISENGTIMNLQYYKGAFVIMSGFIDTETSVGYYNLEVISEQATAYVIKINELKELLSKNLTHFFYVFQTLQKQVSYSLAKFNDFSINGKLGSICSQLLILTYVYGKETPDGIKITLDNLTMQELGYSSGIAHSSAVSRIISKLKQEKVIVYKNSCFYVQNLDYLKRYAPKLDEWFYLAYPATWGKLN
+> LMRG_RS00965 - Listeria monocytogenes 10403S - similarity=1.0
 MNAQAEEFKKYLETNGIKPKQFHKKELIFNQWDPQEYCIFLYDGITKLTSISENGTIMNLQYYKGAFVIMSGFIDTETSVGYYNLEVISEQATAYVIKINELKELLSKNLTHFFYVFQTLQKQVSYSLAKFNDFSINGKLGSICGQLLILTYVYGKETPDGIKITLDNLTMQELGYSSGIAHSSAVSRIISKLKQEKVIVYKNSCFYVQNLDYLKRYAPKLDEWFYLACPATWGKLN
 ```
 
