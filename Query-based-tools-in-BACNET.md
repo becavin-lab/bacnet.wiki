@@ -10,6 +10,8 @@ System.out.println("test run");
 
 When running "bacnet.e4.rap", you will see ''test run'' displayed in the console.
 
+![test_run](https://github.com/becavin-lab/bacnet/raw/master/wiki/test_run.png)
+
 Here are a list of BACNET script to add in runTests() to browse ListeriomicsSample database.
 
 (If you need help for BACNET API go on the [JavaDoc](https://becavin-lab.github.io/bacnet/))
