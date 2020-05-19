@@ -227,6 +227,7 @@ Genome genome = Genome.loadGenome(genomeName);
 // search gene
 Gene gene = genome.getGeneFromName(geneName);
 ArrayList<String> listResults = new ArrayList<String>();
+// go trough all homologs
 for(String genomeNameHomolog : gene.getConservationHashMap().keySet()) {
     Genome genomeHomolog = Genome.loadGenome(genomeNameHomolog);
     String homologInfo = gene.getConservationHashMap().get(genomeNameHomolog);
