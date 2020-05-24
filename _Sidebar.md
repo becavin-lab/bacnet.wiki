@@ -29,3 +29,5 @@
    * [Deploy your website](https://github.com/becavin-lab/bacnet/wiki/Deploy-multi-omics-website)
 
    * [Run query-based multi-omics analysis](https://github.com/becavin-lab/bacnet/wiki/Query-based-tools-in-BACNET)
+
+* [Bacnet Javadoc](https://becavin-lab.github.io/bacnet/index.html)
