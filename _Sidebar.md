@@ -30,4 +30,6 @@
 
    * [Run query-based multi-omics analysis](https://github.com/becavin-lab/bacnet/wiki/Query-based-tools-in-BACNET)
 
+* [Bacnet Architecture](https://github.com/becavin-lab/bacnet/wiki/Bacnet-Architecture)
+
 * [Bacnet Javadoc](https://becavin-lab.github.io/bacnet/index.html)
