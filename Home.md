@@ -62,6 +62,10 @@ The following tutorials will help you deploy light version of listeriomics, name
 
 [Run query-based multi-omics analysis](https://github.com/becavin-lab/bacnet/wiki/Query-based-tools-in-BACNET) - Create a script to query multi-omics datasets
 
+[Bacnet Architecture](https://github.com/becavin-lab/bacnet/wiki/Bacnet-Architecture) - We describe more in detail the architecture of Bacnet
+
+[Bacnet Javadoc](https://becavin-lab.github.io/bacnet/index.html) - Get JavaDoc of all Bacnet API
+
 
 ## Support
 
