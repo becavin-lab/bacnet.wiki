@@ -28,7 +28,7 @@ Some of the dependencies are not available on Windows. Therefore you will need t
 
 1. Launch the creation of the tree using: **"JolyTree.sh -i D:\Programming\GitRepository\ListeriomicsSample\GenomeNCBI\Fasta/ -b PhylogenyGenomes"** and copy the results in _D:\Programming\GitRepository\ListeriomicsSample\Temp\__.
 
-2. Next you need to install FigTree on your computer by going to _http://tree.bio.ed.ac.uk/software/figtree/_. Run FigTree and load the file _PhylogenyGenomes.nwk_ that you created with JolyTree.
+2. Next you need to install FigTree on your computer by going to _http://tree.bio.ed.ac.uk/software/figtree/_. Run FigTree and load the file _PhylogenyGenomes.nwk_ that you created with JolyTree. (see ListeriomicsSample/GenomeNCBI/Homologs/)
 
 3. To create your final phylogenomic tree select **Align Tip Labels** and **Trees>Transform branches>Proportional**, resize labels in **Tip Labels>Font Size** and resize FigTree to have a vertical image. Save the figure in _D:\Programming\GitRepository\ListeriomicsSample\Database\Annotation\PhylogenyGenomes.svg_ so that BACNET interface can access it.
 
