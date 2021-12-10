@@ -9,7 +9,12 @@ In the installer select directly *Eclipse for RCP and RAP developers*
 
 * `Git clone` BACNET on your computer : git@github.com:becavin-lab/bacnet.git
 * Import all plug-ins in your workspace by clicking on *File > Import > General : Projects from Folder or Archive.
-* Select the Directory where you cloned bacnet It should find all plug-ins automatically:
+* Select the Directory where you cloned bacnet It should find all plug-ins automatically.
+
+![Import Project](https://github.com/becavin-lab/bacnet/raw/master/wiki/import_project.png)
+
+(Be sure that "Search for nested projects" is NOT CHECKED)
+
 * Click on *Finish*
 
 You should have all BACNET plugins installed.
@@ -24,7 +29,12 @@ We need to setup the target platform which the place where Eclipse will pick all
 If you have no Eclipse e4 RAP target platform installed, no worries, bacnet comes with it !
 
 * Open bacnet-target-platform/bacnet-target-platform.target 
-In the target definition item bacnet-target-platform.target > Definition), check that it indicates around 300 plug-ins available. Otherwise click on "Reload". If no plug-ins is available then Eclipse will not know where to find the dependencies. As soon as you have the plug-ins available, click on the top-right corner : "Set as active Target Platform".
+
+In the target definition item bacnet-target-platform.target > Definition), check that it indicates around 300 plug-ins available.
+
+![Bacnet_target_platform](https://github.com/becavin-lab/bacnet/raw/master/wiki/bacnet_target_platform.png)
+
+Otherwise click on "Reload". If no plug-ins is available then Eclipse will not know where to find the dependencies. As soon as you have the plug-ins available, click on the top-right corner : "Set as active Target Platform".
 
 The operation is complete if in all bacnet plug-ins there are no dependencies error. Meaning that all plug-ins have been found by Eclipse in the Target platform.
 
