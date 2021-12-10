@@ -1,13 +1,43 @@
 ### Download Java and Eclipse ###
 
-First you need to have at least Java 1.8 JDK installed on your desktop. http://www.oracle.com/technetwork/java/javase/downloads/index.html
+First you need to have at least Java SE 11 installed on your desktop. http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 Eclipse should be downloaded here : http://www.eclipse.org/downloads/.
 In the installer select directly *Eclipse for RCP and RAP developers*
 
+### Import of BACNET ###
+
+* `Git clone` BACNET on your computer : git@github.com:becavin-lab/bacnet.git
+* Import all plug-ins in your workspace by clicking on *File > Import > General : Projects from Folder or Archive.
+* Select the Directory where you cloned bacnet It should find all plug-ins automatically:
+* Click on *Finish*
+
+You should have all BACNET plugins installed.
+
+![Project_explorer](https://github.com/becavin-lab/bacnet/raw/master/wiki/project_explorer.png)
+
+
 ### Setting up Eclipse RAP environment ###
 
-We will now create a new workspace and install the Target Platform to be able to develop Eclipse RAP websites.
+We need to setup the target platform which the place where Eclipse will pick all java and Eclipse RAP dependencies needed
+
+If you have no Eclipse e4 RAP target platform installed, no worries, bacnet comes with it !
+
+* Open bacnet-target-platform/bacnet-target-platform.target 
+In the target definition item bacnet-target-platform.target > Definition), check that it indicates around 300 plug-ins available. Otherwise click on "Reload". If no plug-ins is available then Eclipse will not know where to find the dependencies. As soon as you have the plug-ins available, click on the top-right corner : "Set as active Target Platform".
+
+The operation is complete if in all bacnet plug-ins there are no dependencies error. Meaning that all plug-ins have been found by Eclipse in the Target platform.
+
+* You are ready to proceed and start developing your own multi-omics website using Bacnet *
+
+[Develop your first multi-omics website](https://github.com/becavin-lab/bacnet/wiki/Develop-your-first-multi-omics-website)
+
+You can also do some reading about eclipse RAP and RCP (desktop version) architecture
+
+[Eclipse RAP and RCP architecture](https://github.com/becavin-lab/bacnet/wiki/Eclipse-RAP-and-RCP-architecture)
+
+
+### You can also create your own Eclipse e4 RAP target platform ###
 
 * Create a new workspace named : **workspaceRAP**
 * In the welcome page, select *Overview*, and click on *Rich Ajax Platform (RAP)* tutorial.
@@ -26,44 +56,3 @@ For RAP 3.9, you can add **Eclipse RAP e4 Runtime 3.9 - http://download.eclipse.
 * Validate. You should have now a full Eclipse e4 RAP target platform which should look like that:
 
 ![Capture_d_écran__4_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_3.png)
-
-* Finally, Eclipse community provides many tools to help you develop softwares. Go to *Help > Install New Software...*
-* In the Eclipse update site (i.e. Eclipse 2019-06 - [http://download.eclipse.org/releases/2019-06](http://download.eclipse.org/releases/2019-06)`) go in the category *Web, XML, JavaEE and OSGi Entreprise Development* and select:
-1.  _Rich Ajax Platform (RAP) Tools_ (In the last version of Eclipse these tools are already included)
-2.  _WAR Products (Incubation)_ (Not working properly since RAP 3.4)
-3.  _Eclipse Web Developer Tools, including HTML, JavaScript, CSS, XHTML, and more._
-(You can also use the search bar)
-* Install these plugins
-* **You are all set to develop Eclipse e4 RAP websites**
-
-
-### Import BACNET dependencies
-
-To manage Java dependencies BACNET uses Maven central repository. Eclipse provides many easy-to-use tools to import Java libraries through Maven. [M2Eclipse](https://www.eclipse.org/m2e/) should be already installed on your Eclipse. 
-
-You have to add [eGit plugin](https://www.eclipse.org/egit/)
-* Go to *Help > Install New Software...* 
-* Install all plugins at *http://download.eclipse.org/egit/updates*
-
-
-### Import of BACNET ###
-
-* `Git clone` BACNET on your computer : git@github.com:becavin-lab/bacnet.git
-* Import all projects in your workspace by clicking on *File > Import > Existing Projects into Workspace*
-* Choose the git folder in the root directory
-* Select *BACNET* plugins for RAP development = all except *eclipse.e4.rcp*
-
-![Capture_d_écran__5_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_4.png)
-
-* Click on *Finish*
-* You should have all BACNET plugins installed. Check that you have no **Errors** in the **Problems** windows.
-
-![Capture_d_écran__6_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_5.png)
-
-* You are ready to proceed and start developing your own multi-omics website
-
-[Develop your first multi-omics website](https://github.com/becavin-lab/bacnet/wiki/Develop-your-first-multi-omics-website)
-
-You can also do some reading about eclipse RAP and RCP (desktop version) architecture
-
-[Eclipse RAP and RCP architecture](https://github.com/becavin-lab/bacnet/wiki/Eclipse-RAP-and-RCP-architecture)
