@@ -47,7 +47,12 @@ You can also do some reading about eclipse RAP and RCP (desktop version) archite
 [Eclipse RAP and RCP architecture](https://github.com/becavin-lab/bacnet/wiki/Eclipse-RAP-and-RCP-architecture)
 
 
-### You can also create your own Eclipse e4 RAP target platform ###
+
+
+
+### Create your own Eclipse e4 RAP target platform ###
+
+In case you want to create your own Target platform for developping Eclipse RAP e4 software. Follow these steps:
 
 * Create a new workspace named : **workspaceRAP**
 * In the welcome page, select *Overview*, and click on *Rich Ajax Platform (RAP)* tutorial.
