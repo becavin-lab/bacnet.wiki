@@ -38,6 +38,9 @@ Otherwise click on "Reload". If no plug-ins is available then Eclipse will not k
 
 The operation is complete if in all bacnet plug-ins there are no dependencies error. Meaning that all plug-ins have been found by Eclipse in the Target platform.
 
+![No Problem](https://github.com/becavin-lab/bacnet/raw/master/wiki/no_problem.png)
+
+
 * You are ready to proceed and start developing your own multi-omics website using Bacnet *
 
 [Develop your first multi-omics website](https://github.com/becavin-lab/bacnet/wiki/Develop-your-first-multi-omics-website)
