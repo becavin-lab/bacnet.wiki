@@ -29,7 +29,7 @@ You can now select which database you want to work with at the top of the page. 
 
 You can now deploy the website. In Eclipse, expand folder bacnet.e4.rap, right click on bacnet.e4.rap.launch, select "Run as" then "2 bacnet.e4.rap".
 
-![Listeriomics_sample](https://github.com/becavin-lab/bacnet/raw/master/wiki/bacnet.rap.PNG)
+![Listeriomics_sample](https://github.com/becavin-lab/bacnet/raw/master/wiki/bacnet.rap.png)
 
 Again, if Eclipse gives you an error saying they are missing dependencies, click on _"Run Configurations > Bundles"_. Add the _"Required Bundles"_ and _"Run"_.
 
