@@ -13,7 +13,7 @@ In the installer select directly *Eclipse for RCP and RAP developers*
 
 ![Import Project](https://github.com/becavin-lab/bacnet/raw/master/wiki/import_project.png)
 
-(Be sure that "Search for nested projects" is NOT CHECKED)
+(Be sure that "Search for nested projects" is CHECKED)
 
 * Click on *Finish*
 
