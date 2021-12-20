@@ -1,3 +1,5 @@
+**BACNET V2 - Update December 2021**
+
 ## Running bacnet.e4.rap
 
 If you have followed the first tutorial on [How-to install BACNET](https://github.com/becavin-lab/bacnet/wiki/Install-bacnet) you should already have en **Eclipse e4 RAP target platform** installed and all **BACNET plug-ins** ready to work
