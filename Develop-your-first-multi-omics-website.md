@@ -1,6 +1,8 @@
-If you have followed the first tutorial on [How-to install BACNET](https://github.com/becavin-lab/bacnet/wiki/Install-bacnet) you should already have en **Eclipse e4 RAP target platform** installed and all **BACNET plugins** ready to work
+If you have followed the first tutorial on [How-to install BACNET](https://github.com/becavin-lab/bacnet/wiki/Install-bacnet) you should already have en **Eclipse e4 RAP target platform** installed and all **BACNET plug-ins** ready to work
 
 For this first step we have created a video: [Video tutorial - build multi-omics](https://youtu.be/KqZZyqxQHmg)
+
+We provide a test website named ListeriomicsSample. Clone the database of the website from here : [ListeriomicsSample](https://github.com/becavin-lab/ListeriomicsSample).
 
 ![Capture_d_écran__6_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_5.png)
 
