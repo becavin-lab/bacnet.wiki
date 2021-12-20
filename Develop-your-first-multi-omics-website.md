@@ -30,12 +30,12 @@ If everything went fine you should have ListeriomicsSample website opening in yo
 
 ![Listeriomics_sample](https://github.com/becavin-lab/bacnet/raw/master/wiki/bacnet_rap.PNG)
 
-If everything went right you should already be able to access to the different tools of ListeriomicsSample website. If not you can now start creating the database using _"bacnet.e4.rap.setup"_
+If everything went right you should already be able to access to the different tools of ListeriomicsSample website. But, you might want to create your own multi-omic website. This is done using _bacnet.e4.rap.setup_ website. It provides all tools to add your omics dataset to the database.
 
 
 ## Running bacnet.e4.rap.setup
 
-We will now run the website which we built to create your own multi-omics website. In this wii we will show you how to create again ListeriomicsSample database.
+In the following step of this wiki, we will show you how to create again ListeriomicsSample database.
 
 To run this website follow the same step as for **bacnet.e4.rap**. Open **plugin.xml** in **bacnet.e4.rap.setup**. Update the classpath, click on _Launch a RAP application_ and select **bacnet.e4.rap.setup** launch configuration.
 
