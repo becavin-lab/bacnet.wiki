@@ -28,7 +28,7 @@ Then click on _Launch a RAP Application_, select the launch configuration **bacn
 
 If everything went fine you should have ListeriomicsSample website opening in your browser. If an error appears on the loading of the page, refresh it (F5). If Eclipse gives you an error saying they are missing dependencies, click on _"Run > Run Configurations > bacnet.e4.rap > Bundles"_. Add the _"Required Bundles"_ and _"Run"_.
 
-![Listeriomics_sample](https://github.com/becavin-lab/bacnet/raw/master/wiki/bacnet_rap.png)
+![Listeriomics_sample](https://github.com/becavin-lab/bacnet/raw/master/wiki/bacnet_rap.PNG)
 
 If everything went right you should already be able to access to the different tools of ListeriomicsSample website. If not you can now start creating the database using _"bacnet.e4.rap.setup"_
 
