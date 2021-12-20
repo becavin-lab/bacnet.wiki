@@ -12,9 +12,13 @@ In Eclipse, expand packages _bacnet > src > bacnet_ and double click on **Databa
 
 Next you need to specify in the _BacnetDatabase.ini_ file the correct pathway to your Database. For this go through your folders in your computer and select BACNET repository, open _BacnetDatabase.ini_ file, make the necessary changes and save it.
 
-Once all pathways are set to work with your computer you can launch the BACNET plateform. 
+Once all the path are set to work with your computer you can launch the BACNET platform. 
 
-In Eclipse, expand folder _bacnet.e4.rap.setup_, right click on _bacnet.e4.rap.setup.launch_, select _"Run as"_ then **"1 bacnet.e4.rap.setup"**.
+Open the **plugin.xml** of **bacnet.e4.rap** and update the classpath.
+
+![Update Classpath](https://github.com/becavin-lab/bacnet/raw/master/wiki/classpath.png)
+
+Then click on _Launch a RAP Application_, select the launch configuration **bacnet.e4.rap**. This launch configuration is defined in _bacnet.e4.rap.setup.launch_, select _"Run as"_ then **"1 bacnet.e4.rap.setup"**.
 
 ![Capture_d_écran__8_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Home_2.png)
 
