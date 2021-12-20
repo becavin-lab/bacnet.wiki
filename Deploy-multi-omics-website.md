@@ -23,11 +23,13 @@ Inside both feature, one can find product definition.
 
 For example, open bacnet.webapp.feature > bacnet.webapp.product
 
-![Product definition](https://github.com/becavin-lab/bacnet/blob/master/wiki/product_defintion.png)
+![Product definition](https://github.com/becavin-lab/bacnet/blob/master/wiki/product_definition.png)
 
 Click on Overview > Synchronize. So the feature is synchronized with **bacnet.e4.rap**. Then click on Overview > Launch a RAP Application, use bacnet.e4.rap. You should have the website opening. Your ready to export your product !
 
 ## Export to .war file
+
+(For testing purpose we provide the target .war file at bacnet/bacnet-webapp.war)
 
 For the export we use Maven integration into Eclipse : m2e. It is installed by default in Eclipse. 
 
@@ -59,9 +61,11 @@ and then
 
 ## Deploy on Apache Tomcat
 
+(For testing purpose we provide the target .war file at bacnet/bacnet-webapp.war)
+
 You can deploy on Apache Tomcat server the .war file. Install first [Apache Tomcat server](https://tomcat.apache.org/) on your desktop or distant server. Then use the Manager App portal and add your .war file in the _**WAR file to deploy**_ section
 
-!! The .war export has been tested on Apache Tomcat 8 and 9, running on JavaSE 11 !! On recent JavaSE (17), we were experiencing access problem to the OSGI platform. So try it at your own risk.
+**!! The .war export has been tested on Apache Tomcat 8 and 9, running on JavaSE 11 !! On recent JavaSE (17), we were experiencing access problem to the OSGI platform. So try it at your own risk.**
 
 ![Tomcat App manager](https://github.com/becavin-lab/bacnet/blob/master/wiki/tomcat.png)
 
@@ -80,15 +84,6 @@ The database made of flat files should be uploaded onto the server, no SQL like 
 * Extract the files
 * Update **BacnetDatabase.ini** file to indicate the new location of you database (For example /srv/data/ListeriomicsSample_)
 
-Your website should run correctly and you should be able o visualize your datasets on the _genome viewer_ or _expression Atlas_.
+Your website should run correctly and you should be able to visualize your datasets on the _genome viewer_ or _expression Atlas_.
 **Good Job! Your first multi-omics website is running.**
 It should look like this: [ListeriomicsSample](http://www.genomique.info:10080/ListeriomicsSample/)
-
-## Create a Java software version
-
-If needed the website can also be exported in .jar file or with an executable file to be installed locally for private communication within one laboratory. For that you should switch to _**bacnet.e4.rcp target platform**_. The database which will be used is the same but the interface will not be _bacet.e4.rap_ anymore. import and use _bacnet.e4.rcp_ instead. All views can be used in this version, providing they are included in **bancet.e4.rcp.Application.e4xmi**.
-
-To visualize the results select **bacnet.e4.rcp/META-INF/MANIFEST.MF**, in the _Overview_ section. click on **Launch an Eclipse application**. A multi-omics desktop application should run !
-(If Eclipse gives you an error saying they are missing dependencies, click on "Run Configurations > Bundles". Add the "Required Bundles" and "Run".)
-
-Then you can use the **Export Wizard** from the _MANIFEST.MF_ file to create .jar file or executable which should be installed afterwards on local desktop.
