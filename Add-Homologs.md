@@ -10,7 +10,7 @@ Click on **Create BlastP script**. As stated on the console you need to update t
 
 Check the following screenshot for the paths to change.
 
-![Capture_d_écran__16_](https://github.com/becavin-lab/bacnet/raw/tutorial/wiki/Homologs_1.png)
+![Blast path](https://github.com/becavin-lab/bacnet/raw/master/wiki/blast_path.png)
 
 After applying those changes click again on **Create BlastP script**. Through command line launch the created BlastP scripts. All scripts are stored in _/GenomeNCBI/Temp/Threads/Commands/_.
 
