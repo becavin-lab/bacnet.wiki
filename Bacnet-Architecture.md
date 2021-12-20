@@ -1,14 +1,18 @@
+**BACNET V2 - Update December 2021**
+
 # Setting up Bacnet API
 
-Bacnet was originally developed using Eclipse RCP API. This API has been created for the Eclipse IDE. It helps for the implementation of rich client software. An Ajax version was latter developed named Eclipse RAP for rich internet websites. They have been implemented with similar API allowing for single-source implementation. Hence, Bacnet code is versatile and can be deployed in Eclipse RCP (desktop version) and Eclipse RAP (internet version). The package organization of bacnet reflects this organization:
+Bacnet was originally developed using Eclipse RCP API. This API has been created for the Eclipse IDE. It helps for the implementation of rich client software. An Ajax version was latter developed named Eclipse RAP for rich internet websites. They have been implemented with similar API allowing for single-source implementation. Bacnet is organized in 4 plug-ins and 2 features:
 
-* **bacnet** package for all the necessary tools of the platform
+* **bacnet.core** package for all the necessary tools of the platform
 * **bacnet.scripts** for all methods allowing creation of the database
 * **bacnet.e4.rap.setup** a web interface for multi-omics database creation
 * **bacnet.e4.rap** for creating the mult-iomics website
-* **bacnet.e4.rcp** the desktop version of the website
+It includes also 2 features for the deployement of bacnet websites on Apache Tomcat server:
+* _**bacnet.setup.feature**_ a web interface for multi-omics database creation
+* _**bacnet.webapp.feature**_ for creating the mult-iomics website
 
-Most of the API is placed in **bacnet** package. It includes all core classes for data and sequence manipulation, all visualization tools, all script for data processing. The second package **bacnet.scripts** is used mostly for database creation, and for running specific scripts. Then comes the three packages for the clients. We have built a web interface for the database creation of your multi-omics website: **bacnet.e4.rap.setup**. The final end product will be **bacnet.e4.rap** (website) and **bacnet.e4.rcp** (desktop version). The choice of Eclipse RAP and RCP architecture was made because of its easy to use interface named **WindowBuilder**. It allows the user to quickly design its own view by adding panels, buttons, canvas in a “one click” fashion. One can also add existing graphical API based on Javascript. 
+Most of the API is placed in **bacnet.core** package. It includes all core classes for data and sequence manipulation, all visualization tools, all script for data processing. The second package **bacnet.scripts** is used mostly for database creation, and for running specific scripts. Then comes the three packages for the clients. We have built a web interface for the database creation of your multi-omics website: **bacnet.e4.rap.setup**. The final end product will be **bacnet.e4.rap** (website). The choice of Eclipse RAP architecture was made because of its easy to use interface named **WindowBuilder**. It allows the user to quickly design its own view by adding panels, buttons, canvas in a “one click” fashion. One can also add existing graphical API based on Javascript. 
 Bacnet is capable of dealing with omics data (genomics, transcriptomics and proteomics) and sequence data. For omics datasets we have developed our own Java classes. They all inherited from **bacnet.datamodel.dataset.OmicsData**. The majority of data are matrices of expression and for that we have created a structure close to what is known as DataFrame in R and Python. In Bacnet, it is called **ExpressionMatrix**. For coverage data we created a structure for streaming the file. By saving properly the file and accessing at the right byte we achieved a fast loading of every sequencing data provided in Wig format. We used _java.io.BufferedInputStream_ library for that. All other omics data is serialized using common _java.io.ObjectOutputStream_ library. For the sequence data (genome and genes) we inherited our Bacnet classes from _BioJava API_. We modified some of them to increase loadings and correct some errors in genome annotation parsing. All classes for genome and genome elements can be found in **bacnet.datamodel.sequence**.
 
 
