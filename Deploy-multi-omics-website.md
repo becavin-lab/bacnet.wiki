@@ -29,7 +29,7 @@ Click on Overview > Synchronize. So the feature is synchronized with **bacnet.e4
 
 ## Export to .war file
 
-(For testing purpose we provide the target .war file at bacnet/bacnet-webapp.war)
+(For testing purpose we provide the target .war file at bacnet/bacnet-webapp.war. You can also test the widget we created for Eclipse e4 RAP export: https://github.com/becavin-lab/rap-e4-war-export)
 
 For the export we use Maven integration into Eclipse : m2e. It is installed by default in Eclipse. 
 
