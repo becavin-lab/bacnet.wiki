@@ -4,7 +4,7 @@ For this first step we have created a video: [Video tutorial - build multi-omics
 
 ![Capture_d_écran__6_](https://github.com/becavin-lab/bacnet/raw/master/wiki/Install_5.png)
 
-The first step to develop your multi omics website with BACNET is to modify the pathway to your database indicator file (that can be found in your cloned GIT repositery in bacnet folder). 
+The first step to develop your multi omics website with BACNET is to modify the path to your database indicator file (that can be found in your cloned GIT repositery in bacnet folder). 
 
 In Eclipse, expand packages _bacnet > src > bacnet_ and double click on **Database.java**. Change the pathway to the **BacnetDatabase.ini** file corresponding to your OS (lines 89 to 93). 
 
