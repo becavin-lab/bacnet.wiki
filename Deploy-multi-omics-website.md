@@ -25,7 +25,7 @@ For example, open bacnet.webapp.feature > bacnet.webapp.product
 
 ![Product definition](https://github.com/becavin-lab/bacnet/blob/master/wiki/product_definition.png)
 
-Click on Overview > Synchronize. So the feature is synchronized with **bacnet.e4.rap**. Then click on Overview > Launch a RAP Application, use bacnet.e4.rap. You should have the website opening. Your ready to export your product !
+Click on Overview > Synchronize. So the feature is synchronized with **bacnet.e4.rap**. Then click on Overview > Launch a RAP Application, use bacnet.e4.rap. You should have the website opening. You are ready to export your product !
 
 ## Export to .war file
 
