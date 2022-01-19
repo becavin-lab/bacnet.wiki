@@ -6,7 +6,7 @@
 
    * [Eclipse RAP and RCP architecture](https://github.com/becavin-lab/bacnet/wiki/Eclipse-RAP-and-RCP-architecture)
 
-* Deploy ListeriomicsSample multi-omics website
+* Create ListeriomicsSample multi-omics website
 
    * [Develop your first multi omics website](https://github.com/becavin-lab/bacnet/wiki/Develop-your-first-multi-omics-website)
 
