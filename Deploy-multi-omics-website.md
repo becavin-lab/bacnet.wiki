@@ -37,7 +37,7 @@ Select bacnet > pom.xml (at the root of bacnet project). Right click on Run as >
 
 ![Log Maven](https://github.com/becavin-lab/bacnet/blob/master/wiki/log_maven.png)
 
-It can be found in bacnet.webapp.feature/target/rap-e4-demo.war
+It can be found in bacnet.webapp.feature/target/bacnet-webapp.war
 
 ![Target Maven](https://github.com/becavin-lab/bacnet/blob/master/wiki/target_maven.png)
 
